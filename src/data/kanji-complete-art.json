@@ -1,0 +1,1892 @@
+{
+  "了": {
+    "atlas": "complete01",
+    "tile": 0,
+    "hint": "අන්තිම puzzle කෑල්ල තැබූ විට වැඩේ අවසන්. 了 දකින විට ඒ අවසාන මොහොත මතක් කරන්න.",
+    "scene": "a hand placing the final piece in a completed jigsaw"
+  },
+  "丸": {
+    "atlas": "complete01",
+    "tile": 1,
+    "hint": "දරුවෙක් වටකුරු බෝලයක් පෙරළනවා. බෝලයේ වටය 丸 සමඟ බැඳගන්න.",
+    "scene": "a child rolling a perfectly round orange ball"
+  },
+  "玉": {
+    "atlas": "complete01",
+    "tile": 2,
+    "hint": "රජුගේ ඔටුන්න මත මැණිකක් දිලිසෙනවා. 王 අසල කුඩා තිත වටිනා 玉 මැණික ලෙස සිතන්න.",
+    "scene": "a brilliant green jewel resting on a golden crown"
+  },
+  "久": {
+    "atlas": "complete01",
+    "tile": 3,
+    "hint": "පැරණි ගස අසල ඉබ්බා දිගු කාලයක් ජීවත් වෙලා. ඒ දිගු කාලය 久 ලෙස මතක තබන්න.",
+    "scene": "a very old tortoise beside an ancient tree"
+  },
+  "戸": {
+    "atlas": "complete01",
+    "tile": 4,
+    "hint": "නිවසේ දොර ඇරෙනවා. ඇතුළට යන ඒ දොර 戸.",
+    "scene": "an open wooden house door"
+  },
+  "毛": {
+    "atlas": "complete01",
+    "tile": 5,
+    "hint": "බැටළුවාගේ මෘදු ලොම් අතට ගන්නවා. ලොම් රැල්ල 毛 හැඩයට බැඳගන්න.",
+    "scene": "a fluffy sheep and a loose tuft of wool"
+  },
+  "央": {
+    "atlas": "complete01",
+    "tile": 6,
+    "hint": "ගල් වටයේ හරියට මැද රතු බෝලය. මැද තිබෙන දෙය 央.",
+    "scene": "a red ball exactly in the center of a ring of stones"
+  },
+  "皮": {
+    "atlas": "complete01",
+    "tile": 7,
+    "hint": "දොඩම් ගෙඩියේ පිට පොත්ත ගලවනවා. ඇතුළ නොව පිට ආවරණය 皮.",
+    "scene": "an orange being peeled with skin curling off"
+  },
+  "皿": {
+    "atlas": "complete01",
+    "tile": 8,
+    "hint": "මේසය මත පැතලි පිඟානක්. 皿 රේඛා එහි පතුල සහ දාර ලෙස බලන්න.",
+    "scene": "a ceramic dinner plate holding a little rice bowl"
+  },
+  "州": {
+    "atlas": "complete01",
+    "tile": 9,
+    "hint": "ගඟක් ඉඩම් ප්‍රදේශ වෙන් කරනවා. වෙන් වූ විශාල පාලන ප්‍රදේශයක් 州 ලෙස සිතන්න.",
+    "scene": "a river dividing three colorful regions of land"
+  },
+  "札": {
+    "atlas": "complete01",
+    "tile": 10,
+    "hint": "ලී මිල පතක් අසල මුදල් නෝට්ටුවක්. දෙකම කුඩා පැතලි පත්; ඒ සම්බන්ධය 札.",
+    "scene": "a paper banknote beside a wooden price tag"
+  },
+  "辺": {
+    "atlas": "complete01",
+    "tile": 11,
+    "hint": "පාර අසලම කුඩා ගෙයක්. ගෙදර අවට ප්‍රදේශය 辺 ලෙස මතක තබන්න.",
+    "scene": "a tiny cottage beside a peaceful path"
+  },
+  "弱": {
+    "atlas": "complete01",
+    "tile": 12,
+    "hint": "පැළයට තනිව කෙළින් සිටින්න බැහැ. දුර්වල නිසා කණුවක සහාය ඕනෑ; ඒ 弱.",
+    "scene": "a weak drooping sapling supported by a stick"
+  },
+  "黄": {
+    "atlas": "complete01",
+    "tile": 13,
+    "hint": "සූරියකාන්ත මලත් ලෙමන් ගෙඩියත් කහ. එකම කහ පැහැය 黄 සමඟ බැඳගන්න.",
+    "scene": "a bright yellow sunflower beside a yellow lemon"
+  },
+  "県": {
+    "atlas": "complete01",
+    "tile": 14,
+    "hint": "ජපාන සිතියමේ එක් පළාතක් පාට කරනවා. ඒ පළාත 県.",
+    "scene": "a simple Japan map with one prefecture highlighted"
+  },
+  "軽": {
+    "atlas": "complete01",
+    "tile": 15,
+    "hint": "දැරිය වාහනයක් පහසුවෙන් ඔසවනවා—සැබෑ එකක් නොව සැහැල්ලු සෙල්ලම් වාහනයක්. ඒ සැහැල්ලුව 軽.",
+    "scene": "a little girl easily lifting a small toy car"
+  },
+  "仲": {
+    "atlas": "complete02",
+    "tile": 0,
+    "hint": "යාළුවන් දෙන්නා අතර තවත් යාළුවෙක් සිටිනවා. 亻 කෙනා 中 මැදින් හොඳ සම්බන්ධතාවක් හදනවා; ඒ 仲.",
+    "scene": "two friends with a third friend standing between them"
+  },
+  "低": {
+    "atlas": "complete02",
+    "tile": 1,
+    "hint": "දොර පහත් නිසා කෙනා හිස නමනවා. පහත් උස 低.",
+    "scene": "a person ducking under a very low doorway"
+  },
+  "拾": {
+    "atlas": "complete02",
+    "tile": 2,
+    "hint": "බිම වැටුණු බොත්තම අතින් අහුලා ගන්නවා. අතේ ක්‍රියාව 拾.",
+    "scene": "a hand picking a lost button from the ground"
+  },
+  "秒": {
+    "atlas": "complete02",
+    "tile": 3,
+    "hint": "ඔරලෝසුවේ කුඩා කටුව එක පියවරක් යනවා. ඒ කුඩා කාල ඒකකය 秒 තත්පරය.",
+    "scene": "an hourglass beside a stopwatch with a tiny moving hand"
+  },
+  "競": {
+    "atlas": "complete02",
+    "tile": 4,
+    "hint": "දෙදෙනෙක් එකම ඉලක්කයට තරග කරනවා. යුගල හැඩ දෙක 競 තරගකරුවන් දෙන්නා ලෙස බලන්න.",
+    "scene": "two runners racing side by side toward a ribbon"
+  },
+  "令": {
+    "atlas": "complete02",
+    "tile": 5,
+    "hint": "නායකයා දූතයාට නියෝගයක් භාර දෙනවා. පිළිපැදිය යුතු නියෝගය 令.",
+    "scene": "a leader handing a rolled instruction scroll to a messenger"
+  },
+  "倍": {
+    "atlas": "complete02",
+    "tile": 6,
+    "hint": "එක ඇපල් ගෙඩිය දෙකක් වෙනවා. ප්‍රමාණය දෙගුණ වූ හැටි 倍.",
+    "scene": "one apple reflected as two apples in a magic mirror"
+  },
+  "章": {
+    "atlas": "complete02",
+    "tile": 7,
+    "hint": "පොතේ එක් පරිච්ඡේදයක් රිබන් එකකින් වෙන් කරනවා. එම කොටස 章.",
+    "scene": "an open book with one section marked by a ribbon"
+  },
+  "童": {
+    "atlas": "complete02",
+    "tile": 8,
+    "hint": "කුඩා දරුවා ගමේ සිටගෙන සෙල්ලම් කරනවා. වැඩිහිටියා නොව ඒ දරුවා 童.",
+    "scene": "a child standing on a little village path"
+  },
+  "階": {
+    "atlas": "complete02",
+    "tile": 9,
+    "hint": "ගෙදර පඩිපෙළෙන් තට්ටුවෙන් තට්ටුවට යනවා. එක් මහලක් හෝ පඩියක් 階.",
+    "scene": "a staircase leading up through a dollhouse"
+  },
+  "短": {
+    "atlas": "complete02",
+    "tile": 10,
+    "hint": "ඊතලය බෝංචි පැළය තරම් කෙටියි. 矢 සහ 豆 එකට දැක කෙටි බව 短 මතක් කරන්න.",
+    "scene": "a tiny arrow beside a bean sprout"
+  },
+  "練": {
+    "atlas": "complete02",
+    "tile": 11,
+    "hint": "නූල් බැඳීම නැවත නැවත පුහුණු කරනවා. 糸 නූල් සමඟ කරන පුහුණුව 練.",
+    "scene": "a learner patiently tying and untying colorful threads"
+  },
+  "億": {
+    "atlas": "complete02",
+    "tile": 12,
+    "hint": "කුඩා කෙනා ඉදිරියේ ගණන් කළ නොහැකි විශාල මුදල් ගොඩක්. 億 යනු මිලියන සියයක් බව ඒ විශාලත්වයට බැඳගන්න.",
+    "scene": "a tiny person gazing at an enormous mountain of gold coins"
+  },
+  "課": {
+    "atlas": "complete02",
+    "tile": 13,
+    "hint": "ගුරුවරයා පලතුරක් ගැන පාඩම කියනවා. 言 වචන සහ 果 පලතුර එක් කළ පාඩම 課.",
+    "scene": "a teacher showing fruit to a small class"
+  },
+  "賞": {
+    "atlas": "complete02",
+    "tile": 14,
+    "hint": "හොඳ වැඩේට සිසුවාට ත්‍යාගයක් ලැබෙනවා. අගය කර දෙන ත්‍යාගය 賞.",
+    "scene": "a smiling student receiving a golden trophy"
+  },
+  "像": {
+    "atlas": "complete02",
+    "tile": 15,
+    "hint": "මූර්ති ශිල්පියා අලි ප්‍රතිමාවක් සාදනවා. ජීවමාන අලියා නොව එහි රූපය 像.",
+    "scene": "a sculptor beside a small elephant statue"
+  },
+  "卒": {
+    "atlas": "complete03",
+    "tile": 0,
+    "hint": "ඉගෙනීම අවසන් කර උපාධි සහතිකය ගන්නවා. එම අවසන් කිරීම 卒.",
+    "scene": "a happy graduate holding a diploma in cap and gown"
+  },
+  "協": {
+    "atlas": "complete03",
+    "tile": 1,
+    "hint": "තනිව ඔසවන්න බැරි දැවය කණ්ඩායම එක්ව ඔසවනවා. 力 බල කිහිපය එකතු වූ සහයෝගය 協.",
+    "scene": "several friends lifting one heavy wooden beam together"
+  },
+  "周": {
+    "atlas": "complete03",
+    "tile": 2,
+    "hint": "දරුවා පොකුණ වටේ සම්පූර්ණ වටයක් යනවා. වටය සහ අවට යන අදහස 周.",
+    "scene": "a child walking one complete lap around a round pond"
+  },
+  "囲": {
+    "atlas": "complete03",
+    "tile": 3,
+    "hint": "ළිඳ වටා හතර පැත්තෙන් වැටක්. 井 ළිඳ 囗 කොටුවෙන් වට කළ හැටි 囲.",
+    "scene": "a well surrounded on every side by a square fence"
+  },
+  "固": {
+    "atlas": "complete03",
+    "tile": 4,
+    "hint": "පැරණි ලී කැබැල්ල කොටුවේ හෙල්ලෙන්නේ නැහැ. 古 දෙය 囗 තුළ තදින් ස්ථිර වූ හැටි 固.",
+    "scene": "an old wooden block held tightly in a rigid square case"
+  },
+  "季": {
+    "atlas": "complete03",
+    "tile": 5,
+    "hint": "එකම ගස සෘතු හතරේ වෙනස් වෙනවා. කාලයට වෙනස් වන ඒ සෘතුව 季.",
+    "scene": "one tree showing spring summer autumn winter in four branches"
+  },
+  "希": {
+    "atlas": "complete03",
+    "tile": 6,
+    "hint": "ගල් අතර දුර්ලභ පැළයක් මතු වෙලා. ඒ කුඩා පැළය අලුත් බලාපොරොත්තුවක්; 希.",
+    "scene": "a single glowing seedling among many gray stones"
+  },
+  "材": {
+    "atlas": "complete03",
+    "tile": 7,
+    "hint": "වඩුවා ගසෙන් ලැබුණු දැව තෝරනවා. නිර්මාණයට යොදන අමුද්‍රව්‍ය 材.",
+    "scene": "a carpenter choosing timber planks for a project"
+  },
+  "芸": {
+    "atlas": "complete03",
+    "tile": 8,
+    "hint": "චිත්‍රයත් රංගනයත් කලා හැකියාවන්. මිනිසුන් රසවිඳින ඒ කලාව 芸.",
+    "scene": "an artist painting beside a graceful theater performer"
+  },
+  "技": {
+    "atlas": "complete03",
+    "tile": 9,
+    "hint": "අතේ පුහුණු කුසලතාවෙන් සියුම් වැඩක් කරනවා. එම විශේෂ හැකියාව 技.",
+    "scene": "a craftsperson carefully balancing a delicate wooden model"
+  },
+  "区": {
+    "atlas": "complete03",
+    "tile": 10,
+    "hint": "නගරය කුඩා කොට්ඨාසවලට වෙන් කරලා. එක් වෙන් කළ ප්‍රදේශය 区.",
+    "scene": "a town divided into four fenced neighborhood blocks"
+  },
+  "勇": {
+    "atlas": "complete03",
+    "tile": 11,
+    "hint": "බිය තිබුණත් දරුවා පැටවාට උදව් කරනවා. බිය ජයගෙන කරන නිර්භීත ක්‍රියාව 勇.",
+    "scene": "a brave child helping a frightened puppy cross a bridge"
+  },
+  "毒": {
+    "atlas": "complete03",
+    "tile": 12,
+    "hint": "බෝතලයේ දේ නිසා කොළය මැලවිලා. අත නොතැබිය යුතු විෂ ද්‍රව්‍යය 毒.",
+    "scene": "a sealed poison bottle with a warning symbol beside a wilted leaf"
+  },
+  "浅": {
+    "atlas": "complete03",
+    "tile": 13,
+    "hint": "කුඩා කුරුල්ලාටත් පතුලේ සිටින්න පුළුවන්. ගැඹුර අඩු වතුර 浅.",
+    "scene": "a small bird standing in ankle-deep clear water"
+  },
+  "軍": {
+    "atlas": "complete03",
+    "tile": 14,
+    "hint": "සොල්දාදුවන් සැපයුම් වාහනය වටා එක්ව සිටිනවා. සංවිධානය වූ හමුදාව 軍.",
+    "scene": "a neat group of uniformed soldiers beside a covered supply cart"
+  },
+  "仏": {
+    "atlas": "complete03",
+    "tile": 15,
+    "hint": "නෙළුම් මල අසල සාමකාමී බුදු පිළිමයක්. බුදුන් සහ බෞද්ධ අදහස 仏.",
+    "scene": "a serene Buddha statue beneath a lotus flower"
+  },
+  "築": {
+    "atlas": "complete04",
+    "tile": 0,
+    "hint": "උණත් දැවත් එක්කර ගෙයක් ගොඩනගනවා. ද්‍රව්‍ය ගොඩනැගිල්ලක් කරන ක්‍රියාව 築.",
+    "scene": "workers building a little house using bamboo and wood"
+  },
+  "荷": {
+    "atlas": "complete04",
+    "tile": 1,
+    "hint": "ගමන්කරුගේ උරහිස මත බඩු මල්ලක්. උසුලාගෙන යන බඩු බර 荷.",
+    "scene": "a traveler carrying a large leafy bundle on their shoulders"
+  },
+  "府": {
+    "atlas": "complete04",
+    "tile": 2,
+    "hint": "පළාතේ කටයුතු කරන පාලන කාර්යාලයට මිනිස්සු එනවා. එම පාලන ආයතනය 府.",
+    "scene": "a dignified regional government office with a courtyard"
+  },
+  "浴": {
+    "atlas": "complete04",
+    "tile": 3,
+    "hint": "උණු වතුරේ නාන කෙනාට සුවයි. ශරීරය වතුරෙන් නාවන ක්‍රියාව 浴.",
+    "scene": "a person enjoying a warm bath with gentle steam"
+  },
+  "専": {
+    "atlas": "complete04",
+    "tile": 4,
+    "hint": "අනෙක් වැඩ අතහැර එක් විෂයකටම අවධානය දෙනවා. විශේෂිතව කැපවුණු බව 専.",
+    "scene": "one focused craftsperson at a single dedicated workbench"
+  },
+  "細": {
+    "atlas": "complete04",
+    "tile": 5,
+    "hint": "ඉතා සිහින් නූල කුඩා සිදුරෙන් යනවා. 糸 නූලේ සියුම් බව 細.",
+    "scene": "a thin sewing thread passing through a tiny needle eye"
+  },
+  "兵": {
+    "atlas": "complete04",
+    "tile": 6,
+    "hint": "කඳු මුදුනේ තනි සොල්දාදුවෙක් මුර කරනවා. හමුදාවේ එක් පුද්ගලයා 兵.",
+    "scene": "a lone friendly toy soldier standing guard on a hill"
+  },
+  "栄": {
+    "atlas": "complete04",
+    "tile": 7,
+    "hint": "ගස සරු වෙලා රන් පලතුරු ලැබෙනවා. වර්ධනයෙන් ලැබෙන සමෘද්ධිය හා ගෞරවය 栄.",
+    "scene": "a thriving green tree with golden fruits and a small medal"
+  },
+  "干": {
+    "atlas": "complete04",
+    "tile": 8,
+    "hint": "රෙදි හිරු යට වේලනවා. 干 හැඩය රෙදි දමන කණුව ලෙස මතක තබන්න.",
+    "scene": "laundry hanging on a simple T-shaped clothesline"
+  },
+  "底": {
+    "atlas": "complete04",
+    "tile": 9,
+    "hint": "බාල්දියේ ගල තියෙන්නේ අඩියේම. පහළම පතුල 底.",
+    "scene": "a transparent bucket showing a stone at its very bottom"
+  },
+  "署": {
+    "atlas": "complete04",
+    "tile": 10,
+    "hint": "පොලිස් කාර්යාලයේ ලේඛනයට අත්සන් කරනවා. කාර්යාලයත් අත්සනත් 署 සමඟ බැඳගන්න.",
+    "scene": "a person signing a document at a police station counter"
+  },
+  "恋": {
+    "atlas": "complete04",
+    "tile": 11,
+    "hint": "ආදර ලියුම අතේ තබා ආදරය කරන කෙනාව මතක් කරනවා. ඒ හදවතේ හැඟීම 恋.",
+    "scene": "a person holding a heart-shaped letter and thinking of a loved one"
+  },
+  "訓": {
+    "atlas": "complete04",
+    "tile": 12,
+    "hint": "ගුරුවරයා වචනවලින් උපදෙස් දෙනවා. 言 පැහැදිලි කිරීම ගඟක් සේ ගලායන හැටි 訓.",
+    "scene": "a teacher patiently explaining beside a flowing river"
+  },
+  "祈": {
+    "atlas": "complete04",
+    "tile": 13,
+    "hint": "පූජා ස්ථානයේ දෑත් එක්කර හොඳ දෙයක් ප්‍රාර්ථනා කරනවා. යාච්ඤා කිරීම 祈.",
+    "scene": "a person with clasped hands praying at a quiet shrine"
+  },
+  "枚": {
+    "atlas": "complete04",
+    "tile": 14,
+    "hint": "පත්‍ර එකින් එක ගණන් කරනවා. පැතලි දේවල් ගණන් කරන පදය 枚.",
+    "scene": "a hand counting individual flat sheets of paper"
+  },
+  "禁": {
+    "atlas": "complete04",
+    "tile": 15,
+    "hint": "ගස් දෙක අතරින් යාමට තහනම් ලකුණක්. 林 අසල එම සලකුණ දැක 禁 මතක් කරන්න.",
+    "scene": "two trees with a clear no-entry barrier between them"
+  },
+  "喫": {
+    "atlas": "complete05",
+    "tile": 0,
+    "hint": "කැෆේ එකේ තේ බොමින් කෑමක් කනවා. බීම හා අනුභව කිරීම 喫.",
+    "scene": "a person sipping tea and eating a little bun at a cafe"
+  },
+  "減": {
+    "atlas": "complete05",
+    "tile": 1,
+    "hint": "ටැංකියේ වතුර පිටවී මට්ටම පහළ යනවා. ප්‍රමාණය අඩු වන හැටි 減.",
+    "scene": "water draining from a transparent tank so its level falls"
+  },
+  "順": {
+    "atlas": "complete05",
+    "tile": 2,
+    "hint": "තාරා පැටවුන් පිළිවෙළින් අම්මා පසුපස යනවා. ඒ අනුපිළිවෙළ 順.",
+    "scene": "ducklings following their parent in a neat line down a stream"
+  },
+  "詞": {
+    "atlas": "complete05",
+    "tile": 3,
+    "hint": "ගායකයාට සංගීතයට ගැළපෙන වචන ඕනෑ. ගීතයේ වචන හෙවත් ගී පද 詞.",
+    "scene": "a singer holding a sheet with blank musical staff and speech bubbles"
+  },
+  "歴": {
+    "atlas": "complete05",
+    "tile": 4,
+    "hint": "පැරණි දින පසුකර පා සලකුණු දිගට යනවා. ගත වූ කාලයේ ගමන 歴.",
+    "scene": "footprints passing through a row of old calendar pages"
+  },
+  "宇": {
+    "atlas": "complete05",
+    "tile": 5,
+    "hint": "පුංචි වහල ඉහළින් විශාල අහස විහිදෙනවා. වහලෙන් අවකාශය දක්වා යන අදහස 宇.",
+    "scene": "a tiny house roof opening to a star-filled universe"
+  },
+  "団": {
+    "atlas": "complete05",
+    "tile": 6,
+    "hint": "මිතුරන් එකම සීමාවක එකතු වී වැඩ කරනවා. එම එකමුතු කණ්ඩායම 団.",
+    "scene": "a circle of friends working together inside a square courtyard"
+  },
+  "暴": {
+    "atlas": "complete05",
+    "tile": 7,
+    "hint": "හදිසි කුණාටුව කොළ විසුරුවනවා. එකවර මතු වූ තදබල බලය 暴.",
+    "scene": "a sudden storm violently scattering leaves around a tree"
+  },
+  "乱": {
+    "atlas": "complete05",
+    "tile": 8,
+    "hint": "නූල් සහ සෙල්ලම් බඩු පිළිවෙළක් නැතිව පැටලිලා. ඒ අවුල් තත්ත්වය 乱.",
+    "scene": "a tangled pile of colorful ribbons and scattered toys"
+  },
+  "改": {
+    "atlas": "complete05",
+    "tile": 9,
+    "hint": "කැඩුණු රෝදය වෙනස් කර කරත්තය හදනවා. පැරණි දෙය සංශෝධනය කිරීම 改.",
+    "scene": "a repairer replacing a broken wheel on a little wooden cart"
+  },
+  "絡": {
+    "atlas": "complete05",
+    "tile": 10,
+    "hint": "වෙන වෙනම නූල් එකිනෙකට පැටලෙනවා. 糸 නූල් සම්බන්ධ වන ඒ හැටි 絡.",
+    "scene": "two colorful threads becoming tangled around each other"
+  },
+  "比": {
+    "atlas": "complete05",
+    "tile": 11,
+    "hint": "පැළ දෙක එක ළඟ තබා උස බලනවා. වෙනස දැනගැනීමට සැසඳීම 比.",
+    "scene": "two people comparing the heights of two saplings"
+  },
+  "被": {
+    "atlas": "complete05",
+    "tile": 12,
+    "hint": "සීතලෙන් සම රකින්න රෙද්දක් පොරවනවා. ඇඳුමෙන් සම ආවරණය වූ හැටි 被.",
+    "scene": "a person covering their skin with a warm blanket"
+  },
+  "個": {
+    "atlas": "complete05",
+    "tile": 13,
+    "hint": "ගෙඩි ගොඩෙන් එක ඇපල් ගෙඩියක් වෙන් කරලා. තනි ඒකකයක් ලෙස ගණන් කරන 個.",
+    "scene": "one apple placed alone in its own square compartment"
+  },
+  "圧": {
+    "atlas": "complete05",
+    "tile": 14,
+    "hint": "බර තහඩුව මැටි පහළට තද කරනවා. මතට යොදන පීඩනය 圧.",
+    "scene": "a heavy flat press compressing a mound of clay"
+  },
+  "防": {
+    "atlas": "complete05",
+    "tile": 15,
+    "hint": "වැස්ස පැළයට වැදීම කුඩයෙන් වළක්වනවා. හානියක් පෙරම වළක්වන ආරක්ෂාව 防.",
+    "scene": "an umbrella protecting a little plant from heavy rain"
+  },
+  "史": {
+    "atlas": "complete06",
+    "tile": 0,
+    "hint": "පැරණි සිදුවීම් ලියන ඉතිහාසකරුවෙක්. අතීත සිද්ධිවල වාර්තාව 史.",
+    "scene": "an old historian recording events in a scroll"
+  },
+  "委": {
+    "atlas": "complete06",
+    "tile": 1,
+    "hint": "අස්වැන්න බලාගන්න වගකීම කාන්තාවකට භාර දෙනවා. විශ්වාසයෙන් භාර දීම 委.",
+    "scene": "a woman entrusted with a basket of harvested grain"
+  },
+  "査": {
+    "atlas": "complete06",
+    "tile": 2,
+    "hint": "පෙට්ටිය හොඳින් විමසා බලනවා. සත්‍ය තත්ත්වය දැනගන්න කරන පරීක්ෂාව 査.",
+    "scene": "an inspector examining a wooden crate with a magnifying glass"
+  },
+  "総": {
+    "atlas": "complete06",
+    "tile": 3,
+    "hint": "වෙන වෙනම නූල් සියල්ල එක මිටියකට ගන්නවා. සියල්ල එක් කළ මුළු එකතුව 総.",
+    "scene": "many colored threads gathered into one complete bundle"
+  },
+  "設": {
+    "atlas": "complete06",
+    "tile": 4,
+    "hint": "සැලැස්මට අනුව අලුත් කුටියක් පිහිටුවනවා. අවශ්‍ය දේ සකස් කර පිහිටුවීම 設.",
+    "scene": "a team setting up a small booth with a clear plan"
+  },
+  "省": {
+    "atlas": "complete06",
+    "tile": 5,
+    "hint": "විදුලිය නාස්ති නොවෙන්න පහන අඩු කරනවා. අඩු කර ඉතිරි කිරීම 省 යන එක් අර්ථයක්.",
+    "scene": "an eye watching a dimmed lamp to conserve electricity"
+  },
+  "各": {
+    "atlas": "complete06",
+    "tile": 6,
+    "hint": "එක් එක් පෙට්ටියට එක ඇපල් ගෙඩියක්. සියල්ල එකට නොව එක් එක් යන අදහස 各.",
+    "scene": "separate lunch boxes each receiving one apple"
+  },
+  "勢": {
+    "atlas": "complete06",
+    "tile": 7,
+    "hint": "සුළඟේ ජවයෙන් නැව ඉදිරියට යනවා. ක්‍රියාවට තල්ලුව දෙන බලය 勢.",
+    "scene": "a strong gust filling the sail of a little boat"
+  },
+  "営": {
+    "atlas": "complete06",
+    "tile": 8,
+    "hint": "කඩේ දොර ඇර පාරිභෝගිකයන්ට සේවය කරනවා. ව්‍යාපාරය පවත්වාගෙන යාම 営.",
+    "scene": "a shopkeeper opening and running a little grocery shop"
+  },
+  "領": {
+    "atlas": "complete06",
+    "tile": 9,
+    "hint": "නායකයා තම පාලන ප්‍රදේශයේ සිතියම බලනවා. භාරයේ ඇති ප්‍රදේශය 領.",
+    "scene": "a leader holding a map of the land they manage"
+  },
+  "副": {
+    "atlas": "complete06",
+    "tile": 10,
+    "hint": "ප්‍රධාන සූපවේදියාට සහායකයා උදව් කරනවා. ප්‍රධාන තනතුරට යටින් සහාය දෙන 副.",
+    "scene": "a main chef beside a helpful assistant chef"
+  },
+  "域": {
+    "atlas": "complete06",
+    "tile": 11,
+    "hint": "උයනේ වගා කරන සීමාව වෙන් කරලා. සීමාව ඇතුළත ප්‍රදේශය 域.",
+    "scene": "a circular garden area marked by a low soil border"
+  },
+  "停": {
+    "atlas": "complete06",
+    "tile": 12,
+    "hint": "බස් එක නැවතුමේ නතර වෙනවා. ගමන තාවකාලිකව නවත්වන හැටි 停.",
+    "scene": "a person waiting under a bus stop shelter as a bus halts"
+  },
+  "革": {
+    "atlas": "complete06",
+    "tile": 13,
+    "hint": "සම් කැබැල්ලක් අලුත් වැඩකට සකසනවා. 革 දකින විට එම සම් පත්‍රය මතක් කරන්න.",
+    "scene": "a leatherworker holding a carefully finished leather sheet"
+  },
+  "律": {
+    "atlas": "complete06",
+    "tile": 14,
+    "hint": "සංගීතකරුවන් එකම රිද්මයට වාදනය කරනවා. රටාවකට පාලනය වන හැටි 律.",
+    "scene": "a metronome keeping a neat line of musicians in rhythm"
+  },
+  "準": {
+    "atlas": "complete06",
+    "tile": 15,
+    "hint": "ලී කඳ නියමිත මට්ටමට තිබේද බලනවා. සසඳන සම්මතය 準.",
+    "scene": "a spirit level checking that a beam matches a standard line"
+  },
+  "則": {
+    "atlas": "complete07",
+    "tile": 0,
+    "hint": "කාසි එකම රීතියට පෙළගස්වනවා. ක්‍රියාවට අනුගමනය කරන රීතිය 則.",
+    "scene": "a measuring ruler beside neatly arranged coins"
+  },
+  "導": {
+    "atlas": "complete07",
+    "tile": 1,
+    "hint": "අඳුරේ මාර්ගය පෙන්වමින් මගපෙන්වන්නා ඉදිරියෙන් යනවා. එම මග පෙන්වීම 導.",
+    "scene": "a guide with a lantern leading travelers along a path"
+  },
+  "担": {
+    "atlas": "complete07",
+    "tile": 2,
+    "hint": "හිරු උදාවෙද්දී කම්කරුවා බර උරහිසේ දරනවා. බරත් වගකීමත් දරන අදහස 担.",
+    "scene": "a worker carrying two baskets on a shoulder pole at sunrise"
+  },
+  "額": {
+    "atlas": "complete07",
+    "tile": 3,
+    "hint": "වෙළෙන්දා මුදල් ප්‍රමාණය ගණන් කර නළල අල්ලනවා. මුදල් ප්‍රමාණයත් නළලත් 額 යන අර්ථ දෙක.",
+    "scene": "a merchant looking at a pile of coins and touching their forehead"
+  },
+  "輸": {
+    "atlas": "complete07",
+    "tile": 4,
+    "hint": "බඩු වාහනයකින් නගරයකින් තවත් නගරයකට යනවා. භාණ්ඩ ප්‍රවාහනය 輸.",
+    "scene": "a delivery truck carrying crates between towns"
+  },
+  "燃": {
+    "atlas": "complete07",
+    "tile": 5,
+    "hint": "ලී කඳන් ගින්නට අසුවී දැවෙනවා. ඉන්ධන ගින්නෙන් දැවීම 燃.",
+    "scene": "a campfire burning brightly with glowing wooden logs"
+  },
+  "祝": {
+    "atlas": "complete07",
+    "tile": 6,
+    "hint": "මිතුරන් සාර්ථක වූ කෙනාට මල් දී සුබ පතනවා. සතුටින් සැමරීම 祝.",
+    "scene": "friends congratulating a graduate with flowers and confetti"
+  },
+  "届": {
+    "atlas": "complete07",
+    "tile": 7,
+    "hint": "පාර්සලය ගමනාන්තයට ළඟාවී අතට ලැබෙනවා. භාර දී ළඟා වීම 届.",
+    "scene": "a courier handing a parcel directly to a waiting person"
+  },
+  "触": {
+    "atlas": "complete07",
+    "tile": 8,
+    "hint": "ඇඟිල්ල සමනලයාට මෘදුව ළංවී ස්පර්ශ කරනවා. කෙළින්ම ගැටෙන ඒ මොහොත 触.",
+    "scene": "a fingertip gently touching a butterfly on a leaf"
+  },
+  "層": {
+    "atlas": "complete07",
+    "tile": 9,
+    "hint": "කේක් කැබැල්ලේ වර්ණ තට්ටු එක මත එක. එක් එක් ස්තරය 層.",
+    "scene": "a cutaway cake showing several distinct colored layers"
+  },
+  "型": {
+    "atlas": "complete07",
+    "tile": 10,
+    "hint": "මැටි අච්චුවට තද කර තරුවක් සාදනවා. එකම හැඩය දෙන ආකෘතිය 型.",
+    "scene": "a potter pressing clay into a star-shaped mold"
+  },
+  "庁": {
+    "atlas": "complete07",
+    "tile": 11,
+    "hint": "මහජන කටයුතු සඳහා කාර්යාලයට මිනිස්සු යනවා. රාජ්‍ය ආයතනය 庁.",
+    "scene": "a tidy civic government building with people entering"
+  },
+  "管": {
+    "atlas": "complete07",
+    "tile": 12,
+    "hint": "උණ නළයෙන් වතුර ගෙන යනවා. ඇතුළෙන් ද්‍රව්‍ය ගමන් කරන නළය 管.",
+    "scene": "a bamboo water pipe carrying water through a garden"
+  },
+  "象": {
+    "atlas": "complete07",
+    "tile": 13,
+    "hint": "දිග හොඬවැල ඇති අලියෙක්. 象 හැඩයේ පහළ රේඛා අලියාගේ ශරීරයට බැඳගන්න.",
+    "scene": "a friendly elephant with a long curved trunk"
+  },
+  "量": {
+    "atlas": "complete07",
+    "tile": 14,
+    "hint": "සහල් තරාදියෙන් මනිනවා. කොපමණ තිබේද කියන ප්‍රමාණය 量.",
+    "scene": "a shopkeeper measuring rice on a balanced weighing scale"
+  },
+  "境": {
+    "atlas": "complete07",
+    "tile": 15,
+    "hint": "උයන් දෙක හමුවන තැන කුඩා තාප්පයක්. එක් ප්‍රදේශයක් අවසන් වන සීමාව 境.",
+    "scene": "two gardens meeting at a low boundary wall"
+  },
+  "武": {
+    "atlas": "complete08",
+    "tile": 0,
+    "hint": "සටන් පුහුණුකරු ලී දණ්ඩෙන් පුහුණු වෙනවා. සටන් හා යුද කුසලතාවේ අදහස 武.",
+    "scene": "a calm martial artist holding a wooden training staff"
+  },
+  "述": {
+    "atlas": "complete08",
+    "tile": 1,
+    "hint": "ගමන්කරු සිතියම පෙන්වමින් සිද්ධිය විස්තර කරනවා. වචනවලින් ප්‍රකාශ කිරීම 述.",
+    "scene": "a traveler explaining a journey using a picture map"
+  },
+  "販": {
+    "atlas": "complete08",
+    "tile": 2,
+    "hint": "භාණ්ඩ දී ඒ වෙනුවට මුදල් ගන්නවා. ව්‍යාපාරිකව විකිණීම 販.",
+    "scene": "a vendor exchanging a small basket of goods for coins"
+  },
+  "含": {
+    "atlas": "complete08",
+    "tile": 3,
+    "hint": "බඳුන ඇතුළේ චෙරි ගෙඩිය අඩංගුයි. දෙයක් ඇතුළත තිබීම 含.",
+    "scene": "a clear glass bowl containing one bright cherry"
+  },
+  "況": {
+    "atlas": "complete08",
+    "tile": 4,
+    "hint": "ගඟේ මට්ටමත් කාලගුණයත් බලනවා. දැන් පවතින තත්ත්වය 況.",
+    "scene": "a weather observer checking a river during changing weather"
+  },
+  "補": {
+    "atlas": "complete08",
+    "tile": 5,
+    "hint": "ඇඳුමේ හිඩැසට අමතර රෙදි කැබැල්ලක් දමනවා. අඩු දේ පුරවන 補 අදහස මතක තබන්න.",
+    "scene": "a hand sewing a patch onto a torn jacket"
+  },
+  "効": {
+    "atlas": "complete08",
+    "tile": 6,
+    "hint": "හදාගත් රෝදය හොඳින් වැඩ කර පැළවලට වතුර දෙනවා. හොඳින් ක්‍රියා කරන ප්‍රතිඵලය 効.",
+    "scene": "a repaired water wheel working smoothly and watering plants"
+  },
+  "豊": {
+    "atlas": "complete08",
+    "tile": 7,
+    "hint": "කූඩයෙන් එළවළුත් ධාන්‍යත් පිරී ඉතිරෙනවා. හිඟ නැති සරු බහුල බව 豊.",
+    "scene": "a huge harvest basket overflowing with rice and vegetables"
+  },
+  "巻": {
+    "atlas": "complete08",
+    "tile": 8,
+    "hint": "ලිපියත් රිබන් එකත් වට කර ඔතනවා. ඔතාගත් වෙළුම සහ ඔතීම 巻.",
+    "scene": "a rolled scroll beside a hand winding a ribbon"
+  },
+  "捜": {
+    "atlas": "complete08",
+    "tile": 9,
+    "hint": "නැති යතුර කුෂන් යට පවා සොයනවා. නැති දෙයක් සෙවීම 捜.",
+    "scene": "a person searching for a lost key under a cushion"
+  },
+  "替": {
+    "atlas": "complete08",
+    "tile": 10,
+    "hint": "පරණ සපත්තුව වෙනුවට අලුත් එක දමනවා. එකක් වෙනුවට තවත් එකක් මාරු කිරීම 替.",
+    "scene": "a person replacing a worn shoe with a new shoe"
+  },
+  "造": {
+    "atlas": "complete08",
+    "tile": 11,
+    "hint": "ලී කැබලි එක්කර අලුත් ඔරුවක් සාදනවා. ද්‍රව්‍යවලින් දෙයක් නිර්මාණය කිරීම 造.",
+    "scene": "a craftsperson constructing a little wooden boat"
+  },
+  "印": {
+    "atlas": "complete08",
+    "tile": 12,
+    "hint": "මුද්‍රාව තැබූ තැන රතු සලකුණක් ඉතිරි වෙනවා. අනන්‍ය සලකුණ 印.",
+    "scene": "a red ink stamp leaving a clear round mark on paper"
+  },
+  "復": {
+    "atlas": "complete08",
+    "tile": 13,
+    "hint": "ගිය පාරේම ආපසු ගෙදර එනවා. නැවත පැමිණීම 復.",
+    "scene": "a traveler returning along their own footprints to a small house"
+  },
+  "筆": {
+    "atlas": "complete08",
+    "tile": 14,
+    "hint": "උණ දණ්ඩක් ඇති පින්සලින් ලියන්න සූදානම්. ලිවීමට යොදන පින්සල 筆.",
+    "scene": "a bamboo-handled calligraphy brush poised over blank paper"
+  },
+  "刺": {
+    "atlas": "complete08",
+    "tile": 15,
+    "hint": "රෝස කටුව ඇඟිල්ලට ඇනෙනවා. තියුණු අගකින් ඇනීම 刺.",
+    "scene": "a fingertip being lightly pricked by a rose thorn"
+  },
+  "郵": {
+    "atlas": "complete09",
+    "tile": 0,
+    "hint": "ලියුම තැපැල් පෙට්ටියට දමනවා. ලියුම් ගෙන යන තැපෑල 郵.",
+    "scene": "a postal worker putting an envelope into a red mailbox"
+  },
+  "再": {
+    "atlas": "complete09",
+    "tile": 1,
+    "hint": "කඩා වැටුණු කුළුණ දරුවා නැවත හදනවා. තවත් වරක් කරන අදහස 再.",
+    "scene": "a child building the same block tower a second time"
+  },
+  "接": {
+    "atlas": "complete09",
+    "tile": 2,
+    "hint": "අත් දෙකෙන් කෑලි දෙක එකිනෙකට සම්බන්ධ කරනවා. දෙපැත්ත ගැටී එක් වීම 接.",
+    "scene": "two hands connecting matching puzzle pieces"
+  },
+  "占": {
+    "atlas": "complete09",
+    "tile": 3,
+    "hint": "පේන කියන්නා අනාගතය ගැන කියනවා. 占 යන පේන කීමේ අර්ථයට ඒ රූපය බැඳගන්න.",
+    "scene": "a fortune teller looking into a glowing crystal ball"
+  },
+  "悩": {
+    "atlas": "complete09",
+    "tile": 4,
+    "hint": "හදවත අසල සිතිවිලි පැටලිලා. හිතේ බරක් ඇතිව කරදර වීම 悩.",
+    "scene": "a worried person with a small tangled cloud above their heart"
+  },
+  "昇": {
+    "atlas": "complete09",
+    "tile": 5,
+    "hint": "හිරු කඳු ඉහළින් නැගී එනවා. පහළ සිට ඉහළට නැගීම 昇.",
+    "scene": "the sun rising above a stepped mountain horizon"
+  },
+  "濃": {
+    "atlas": "complete09",
+    "tile": 6,
+    "hint": "තේ කෝප්පයක පාට ඉතා තදයි. දියාරු නොව සාන්ද්‍ර බව 濃.",
+    "scene": "two tea cups one very dark and strongly concentrated"
+  },
+  "極": {
+    "atlas": "complete09",
+    "tile": 7,
+    "hint": "ගමන්කරු පෘථිවියේ ඈතම අන්තයට ගිහින්. අවසන් සීමාව හෝ අන්තය 極.",
+    "scene": "a traveler standing at the farthest icy pole beside a tiny globe"
+  },
+  "逆": {
+    "atlas": "complete09",
+    "tile": 8,
+    "hint": "ගඟ පහළට ගලාගියත් මාලුවා ඉහළට යනවා. සාමාන්‍ය දිශාවට ප්‍රතිවිරුද්ධව යාම 逆.",
+    "scene": "a fish swimming against the direction of a stream"
+  },
+  "巨": {
+    "atlas": "complete09",
+    "tile": 9,
+    "hint": "ගෙදරටත් වඩා උස යෝධයා. සාමාන්‍යයට වඩා අති විශාල බව 巨.",
+    "scene": "a gigantic friendly giant beside a tiny cottage"
+  },
+  "庫": {
+    "atlas": "complete09",
+    "tile": 10,
+    "hint": "වහලක් යට භාණ්ඩ වාහනය තබනවා. බඩු ආරක්ෂා කර තබන ගබඩාව 庫.",
+    "scene": "a roofed warehouse sheltering a little delivery cart"
+  },
+  "児": {
+    "atlas": "complete09",
+    "tile": 11,
+    "hint": "පුංචි දරුවා සෙල්ලම් බඩුව සමඟ ඉන්නවා. කුඩා දරුවා යන අදහස 児.",
+    "scene": "a happy little toddler beside a small toy rabbit"
+  },
+  "幼": {
+    "atlas": "complete09",
+    "tile": 12,
+    "hint": "ළදරුවාට පුංචි බාල්දියත් අමාරුයි. තවම කුඩා ළමා වයස 幼.",
+    "scene": "a very young child learning to lift a tiny bucket"
+  },
+  "清": {
+    "atlas": "complete09",
+    "tile": 13,
+    "hint": "වතුර කොතරම් පිරිසිදුද කියනවා නම් නිල් අහසත් පැහැදිලිව පෙනෙනවා. ඒ පිරිසිදු බව 清.",
+    "scene": "crystal clear blue water reflecting the sky"
+  },
+  "録": {
+    "atlas": "complete09",
+    "tile": 14,
+    "hint": "කුරුලු හඬ පසුව අහන්න පටිගත කරනවා. නැවත බැලීමට හෝ ඇසීමට වාර්තා කිරීම 録.",
+    "scene": "a microphone recording birdsong beside a blank notebook"
+  },
+  "移": {
+    "atlas": "complete09",
+    "tile": 15,
+    "hint": "පැළ බඳුන තිබූ තැනින් වෙනත් තැනකට ගෙන යනවා. ස්ථානය මාරු කිරීම 移.",
+    "scene": "a person moving a potted plant from one place to another"
+  },
+  "並": {
+    "atlas": "complete10",
+    "tile": 0,
+    "hint": "දෙදෙනා එක ළඟ එකම පේළියේ සිටිනවා. පෙළගැසී සමාන්තරව සිටීම 並.",
+    "scene": "two identical people standing side by side in a neat row"
+  },
+  "乾": {
+    "atlas": "complete10",
+    "tile": 1,
+    "hint": "හිරු එළියෙන් තුවායේ වතුර නැති වෙලා. තෙත නැති වියළි බව 乾.",
+    "scene": "a dry towel hanging beneath bright sunshine"
+  },
+  "欧": {
+    "atlas": "complete10",
+    "tile": 2,
+    "hint": "ලෝක සිතියමේ යුරෝපය තෝරනවා. බලකොටුව සහ සුළං මෝල 欧 මතක රූපයට යොදන්න.",
+    "scene": "a small globe highlighting Europe beside a castle and windmill"
+  },
+  "臣": {
+    "atlas": "complete10",
+    "tile": 3,
+    "hint": "රාජ සේවකයා පාලකයාට උපදෙස් ලියවිල්ලක් දෙනවා. රජුට සේවය කරන නිලධාරියා 臣.",
+    "scene": "a respectful royal advisor offering a scroll to a seated ruler"
+  },
+  "略": {
+    "atlas": "complete10",
+    "tile": 4,
+    "hint": "දිග විස්තරය වෙනුවට කෙටි සරල මගක් පෙන්වනවා. අනවශ්‍ය කොටස් අත්හැර සංක්ෂේප කිරීම 略.",
+    "scene": "a long winding route simplified into a short direct path"
+  },
+  "板": {
+    "atlas": "complete10",
+    "tile": 5,
+    "hint": "ගසෙන් කපාගත් පැතලි ලී ලෑල්ල අතේ. එම ලෑල්ල හෝ පුවරුව 板.",
+    "scene": "a carpenter holding one flat wooden plank"
+  },
+  "詰": {
+    "atlas": "complete10",
+    "tile": 6,
+    "hint": "ගමන් මල්ල ඉඩ නැති තරමට පුරවලා. තදින් පිරී ඇති හැටි 詰.",
+    "scene": "a suitcase packed so tightly a little scarf sticks out"
+  },
+  "照": {
+    "atlas": "complete10",
+    "tile": 7,
+    "hint": "අඳුරු කෙළවරට පහනේ එළිය වැටෙනවා. දෙයක් මත ආලෝකය දැමීම 照.",
+    "scene": "a lantern shining on a dark corner of a room"
+  },
+  "快": {
+    "atlas": "complete10",
+    "tile": 8,
+    "hint": "සිසිල් සුළඟට හිතත් සැහැල්ලු වෙනවා. සුවපහසු සතුටුදායක හැඟීම 快.",
+    "scene": "a relaxed person smiling in a cool gentle breeze"
+  },
+  "版": {
+    "atlas": "complete10",
+    "tile": 9,
+    "hint": "එකම අච්චුවෙන් පොත් පිටපත් මුද්‍රණය කරනවා. මුද්‍රණ අච්චුව සහ සංස්කරණය 版.",
+    "scene": "a printer holding a carved printing block above fresh book copies"
+  },
+  "預": {
+    "atlas": "complete10",
+    "tile": 10,
+    "hint": "ගමන් මල්ල තාවකාලිකව වෙන කෙනෙකුට භාර දෙනවා. ආරක්ෂාවට තබන්න භාර දීම 預.",
+    "scene": "a traveler entrusting a suitcase to a friendly cloakroom attendant"
+  },
+  "延": {
+    "atlas": "complete10",
+    "tile": 11,
+    "hint": "රිබන් එක තවත් දිගට ඇදගෙන යනවා. පවතින දිග හෝ කාලය වැඩි කිරීම 延.",
+    "scene": "two hands stretching a long ribbon further along a table"
+  },
+  "翌": {
+    "atlas": "complete10",
+    "tile": 12,
+    "hint": "පරණ දවස පසුකර ඊළඟ හිරු උදාව එනවා. පියාපත් වගේ 羽 ඉදිරියට ගෙන යන ඊළඟ දිනය 翌.",
+    "scene": "a calendar page turning toward the next sunrise with two wings above"
+  },
+  "符": {
+    "atlas": "complete10",
+    "tile": 13,
+    "hint": "කුඩා ලකුණක් විශේෂ අර්ථයක් දරනවා. සංගීත ලකුණක් හෝ සංකේතයක් 符.",
+    "scene": "a bamboo tag beside a clear musical note symbol"
+  },
+  "普": {
+    "atlas": "complete10",
+    "tile": 14,
+    "hint": "හිරු එළිය ගමේ හැම ගෙදරටම ලැබෙනවා. බොහෝ දෙනාට පොදු සාමාන්‍ය බව 普.",
+    "scene": "the sun shining equally over ordinary village houses"
+  },
+  "掃": {
+    "atlas": "complete10",
+    "tile": 15,
+    "hint": "කොළ එකතු කර බිම අතුගානවා. අතෙන් කොස්ස ගෙන අතුගෑම 掃.",
+    "scene": "a hand sweeping fallen leaves with a broom"
+  },
+  "泥": {
+    "atlas": "complete11",
+    "tile": 0,
+    "hint": "සපත්තු මඩ වළට වැටී දුඹුරු වතුර ඉසෙනවා. පස් සහ වතුර මිශ්‍ර වූ මඩ 泥.",
+    "scene": "a pair of boots splashing into a muddy puddle"
+  },
+  "棒": {
+    "atlas": "complete11",
+    "tile": 1,
+    "hint": "කෙළින් දිග ලී දණ්ඩ අතේ. ගසෙන් සාදාගත් පොල්ල 棒.",
+    "scene": "a child holding a straight wooden walking stick"
+  },
+  "孫": {
+    "atlas": "complete11",
+    "tile": 2,
+    "hint": "ආච්චි හෝ සීයා කුඩා දරුවාගේ අත අල්ලනවා. පරම්පරා දෙක පහළ මුණුබුරා හෝ මිණිබිරිය 孫.",
+    "scene": "a grandparent holding hands with a small grandchild"
+  },
+  "帯": {
+    "atlas": "complete11",
+    "tile": 3,
+    "hint": "කිමෝනෝව ඉණ වටා පටියෙන් බැඳලා. වටකර බැඳෙන දිග පටිය 帯.",
+    "scene": "a colorful sash wrapped around a kimono waist"
+  },
+  "菜": {
+    "atlas": "complete11",
+    "tile": 4,
+    "hint": "කොළ පැහැති ආහාර එළවළු කූඩයේ. කෑමට ගන්න එම කොළ එළවළු 菜.",
+    "scene": "a fresh basket of leafy green vegetables"
+  },
+  "貨": {
+    "atlas": "complete11",
+    "tile": 5,
+    "hint": "භාණ්ඩ පෙට්ටි මුදල් වෙනුවට හුවමාරු කරනවා. වෙළඳාමට ගෙන යන භාණ්ඩ 貨.",
+    "scene": "cargo crates being exchanged beside a small pile of coins"
+  },
+  "陸": {
+    "atlas": "complete11",
+    "tile": 6,
+    "hint": "වතුරෙන් ගිය ඔරුව ගොඩට ළඟාවෙනවා. මුහුද නොවන ඝන ගොඩබිම 陸.",
+    "scene": "a boat reaching a broad grassy shore after crossing water"
+  },
+  "均": {
+    "atlas": "complete11",
+    "tile": 7,
+    "hint": "තරාදියේ දෙපස එකම ප්‍රමාණය. වෙනසක් නැති සමාන හා සමබර බව 均.",
+    "scene": "a balance scale with equal portions of sand in both pans"
+  },
+  "採": {
+    "atlas": "complete11",
+    "tile": 8,
+    "hint": "අත ගසට දිගු කර පලතුර නෙළනවා. 扌 අතෙන් තෝරා ගන්නා ක්‍රියාව 採.",
+    "scene": "a hand picking a ripe apple from a tree"
+  },
+  "永": {
+    "atlas": "complete11",
+    "tile": 9,
+    "hint": "ගඟ දිගටම ගලායනවා වගේ කාලයත් අවසානයක් නැහැ. සදා පවතින බව 永.",
+    "scene": "a flowing river curling into an endless loop under stars"
+  },
+  "液": {
+    "atlas": "complete11",
+    "tile": 10,
+    "hint": "බඳුනෙන් දියර පහළට ගලායනවා. ඝන ගලක් නොව ගලායන ද්‍රව්‍යය 液.",
+    "scene": "a glass jug pouring a smooth blue liquid into a cup"
+  },
+  "績": {
+    "atlas": "complete11",
+    "tile": 11,
+    "hint": "නූල්වලින් කළ වැඩේ අවසන් කර හොඳ ප්‍රතිඵල පෙන්වනවා. උත්සාහයෙන් ලැබුණු කාර්ය සාධනය 績.",
+    "scene": "a student displaying finished weaving beside earned medals"
+  },
+  "複": {
+    "atlas": "complete11",
+    "tile": 12,
+    "hint": "එක ඇඳුමක් වෙනුවට පිටපත් දෙකක් තියෙනවා. තනි නොව බහු හෝ දෙගුණ බව 複.",
+    "scene": "two identical coats hanging together in layered pairs"
+  },
+  "党": {
+    "atlas": "complete11",
+    "tile": 13,
+    "hint": "එකම අදහස වටා මිනිසුන් එක්වෙනවා. එකම දේශපාලන කණ්ඩායම 党.",
+    "scene": "a group of people gathered under the same plain colored banner"
+  },
+  "捨": {
+    "atlas": "complete11",
+    "tile": 14,
+    "hint": "අනවශ්‍ය කැඩුණු දේ අතහැර බඳුනට දමනවා. ඉවත දමා අත්හැරීම 捨.",
+    "scene": "a hand dropping an unwanted broken toy into a bin"
+  },
+  "汚": {
+    "atlas": "complete11",
+    "tile": 15,
+    "hint": "සුදු ඇඳුමට අපිරිසිදු වතුර වැටෙනවා. පිරිසිදුකම නැති අපිරිසිදු බව 汚.",
+    "scene": "a clean white shirt splashed with brown dirty water"
+  },
+  "簡": {
+    "atlas": "complete12",
+    "tile": 0,
+    "hint": "අමතර සැරසිලි නැති උණ කැබලි කිහිපයක පාලමක්. සංකීර්ණ නැති සරල බව 簡.",
+    "scene": "a simple bamboo bridge made with only a few straight pieces"
+  },
+  "誌": {
+    "atlas": "complete12",
+    "tile": 1,
+    "hint": "විවිධ ලිපි සහ රූප සඟරාවට එකතු කරනවා. නිතර පළ වන ලිඛිත වාර්තාව 誌.",
+    "scene": "a colorful magazine open beside a pen and a neat stack of issues"
+  },
+  "尊": {
+    "atlas": "complete12",
+    "tile": 2,
+    "hint": "වටිනා බඳුන උස තැනක ගෞරවයෙන් තබනවා. අගය කර උතුම් ලෙස සැලකීම 尊.",
+    "scene": "a precious ceremonial cup displayed respectfully on a high stand"
+  },
+  "敬": {
+    "atlas": "complete12",
+    "tile": 3,
+    "hint": "වැඩිහිටියාට හිස නමා ගෞරවය දක්වනවා. ක්‍රියාවෙන් ගෞරව කිරීම 敬.",
+    "scene": "a younger person bowing respectfully to an elder"
+  },
+  "灰": {
+    "atlas": "complete12",
+    "tile": 4,
+    "hint": "ගින්න නිවී ගියාට අළු ඉතිරි වෙලා. දැවීමෙන් ඉතිරි වූ灰 අළු මතක තබන්න.",
+    "scene": "a small pile of gray ash beneath an extinguished campfire"
+  },
+  "著": {
+    "atlas": "complete12",
+    "tile": 5,
+    "hint": "ලේඛකයාගේ පොත අනෙක් ඒවා අතර කැපී පෙනෙනවා. ලිවීමත් ප්‍රසිද්ධව කැපී පෙනීමත් 著.",
+    "scene": "an author beside a book that stands brightly above ordinary books"
+  },
+  "蔵": {
+    "atlas": "complete12",
+    "tile": 6,
+    "hint": "වටිනා දේ ගබඩා කාමරය තුළ තබා තිබෙනවා. සුරක්ෂිතව ගබඩා කර තැබීම 蔵.",
+    "scene": "a traditional storehouse protecting carefully stacked jars"
+  },
+  "装": {
+    "atlas": "complete12",
+    "tile": 7,
+    "hint": "කණ්ණාඩිය ඉදිරියේ ඇඳුම ඇඳ හැඩ වෙනවා. ඇඳුම්වලින් සැරසීම 装.",
+    "scene": "a person putting on a neat jacket in front of a mirror"
+  },
+  "裏": {
+    "atlas": "complete12",
+    "tile": 8,
+    "hint": "කබාය පෙරළා ඇතුළු පැත්ත බලනවා. සාමාන්‍යයෙන් නොපෙනෙන පිටුපස හෝ ඇතුළු පැත්ත 裏.",
+    "scene": "a coat turned inside out to show its inner lining"
+  },
+  "諸": {
+    "atlas": "complete12",
+    "tile": 9,
+    "hint": "වෙනස් මිනිසුන්ට වෙනස් අදහස් තියෙනවා. එකක් නොව විවිධ බොහෝ දේ යන අදහස 諸.",
+    "scene": "several different people holding different colored speech bubbles"
+  },
+  "臓": {
+    "atlas": "complete12",
+    "tile": 10,
+    "hint": "ශරීර ආකෘතියේ හදවතත් පෙනහලුත් ඇතුළේ. එම අභ්‍යන්තර ඉන්ද්‍රියයන් 臓.",
+    "scene": "a friendly educational body model showing heart lungs and stomach"
+  },
+  "純": {
+    "atlas": "complete12",
+    "tile": 11,
+    "hint": "නූල් රෝලේ වෙනත් පාටක් මිශ්‍ර නැහැ. මිශ්‍ර නොවූ පිරිසිදු බව 純.",
+    "scene": "a spotless spool of pure white thread with no mixed colors"
+  },
+  "紅": {
+    "atlas": "complete12",
+    "tile": 12,
+    "hint": "නූලත් මලත් තද රතු පාටයි. තද රතු පැහැය 紅 සමඟ බැඳගන්න.",
+    "scene": "a red thread spool beside a vivid crimson flower"
+  },
+  "拝": {
+    "atlas": "complete12",
+    "tile": 13,
+    "hint": "දෑත් එක්කර ගෞරවයෙන් නමස්කාර කරනවා. නමා ආචාර කරන ක්‍රියාව 拝.",
+    "scene": "a person bowing with palms joined before a shrine"
+  },
+  "劇": {
+    "atlas": "complete12",
+    "tile": 14,
+    "hint": "වේදිකාවේ නළු නිළියන් කතාවක් රඟදක්වනවා. රංගනයෙන් ඉදිරිපත් කරන නාට්‍යය 劇.",
+    "scene": "actors performing a gentle scene on a small theater stage"
+  },
+  "承": {
+    "atlas": "complete12",
+    "tile": 15,
+    "hint": "වටිනා දෙය අත් දෙකෙන්ම පිළිගන්නවා. භාරගෙන පිළිගැනීම 承.",
+    "scene": "two hands receiving an important gift with care"
+  },
+  "損": {
+    "atlas": "complete13",
+    "tile": 0,
+    "hint": "බඳුන වැටී කැඩිලා මුදල් වටිනාකමත් නැතිවෙනවා. සිදු වූ හානිය සහ අලාභය 損.",
+    "scene": "a dropped clay pot broken beside spilled coins"
+  },
+  "枝": {
+    "atlas": "complete13",
+    "tile": 1,
+    "hint": "ගසේ කඳෙන් දෙපසට අතු බෙදෙනවා. ප්‍රධාන කඳෙන් පිටතට යන අත්ත 枝.",
+    "scene": "a tree branch splitting into two leafy twigs"
+  },
+  "紹": {
+    "atlas": "complete13",
+    "tile": 2,
+    "hint": "කෙනෙක් යාළුවන් දෙන්නා එකිනෙකාට හඳුන්වා දෙනවා. අලුත් සම්බන්ධතාවක් හදන හඳුන්වා දීම 紹.",
+    "scene": "a person introducing two new friends with a ribbon linking them"
+  },
+  "介": {
+    "atlas": "complete13",
+    "tile": 3,
+    "hint": "දෙදෙනා අතර තෙවැන්නා සිට උදව් කරනවා. අතරමැදින් මැදිහත් වීම 介.",
+    "scene": "a mediator standing calmly between two people shaking hands"
+  },
+  "旧": {
+    "atlas": "complete13",
+    "tile": 4,
+    "hint": "කලින් දවස්වල ඡායාරූපය පැරණි වෙලා. අලුත් නොව පැරණි බව 旧.",
+    "scene": "an old faded calendar and a worn family photo"
+  },
+  "姓": {
+    "atlas": "complete13",
+    "tile": 5,
+    "hint": "පවුලේ අය එකම නාම පතට සම්බන්ධයි. පවුලට පොදු වාසගම 姓.",
+    "scene": "a family tree with several relatives sharing one blank name tag"
+  },
+  "将": {
+    "atlas": "complete13",
+    "tile": 6,
+    "hint": "නායකයා ඉදිරියේ කරන දේ සැලසුම් කරනවා. නායකත්වය සහ අනාගත සැලැස්ම 将.",
+    "scene": "a thoughtful leader moving pieces on a strategy board"
+  },
+  "伸": {
+    "atlas": "complete13",
+    "tile": 7,
+    "hint": "අත තවත් දිගට දිගු කරනවා. තිබුණු දිග ඉදිරියට වැඩි වීම 伸.",
+    "scene": "a person stretching both arms high toward a tree branch"
+  },
+  "幅": {
+    "atlas": "complete13",
+    "tile": 8,
+    "hint": "තිරයේ එක් පැත්තකින් අනෙක් පැත්තට දුර මනිනවා. දිග නොව පළල 幅.",
+    "scene": "two hands measuring the width of a wide curtain"
+  },
+  "甘": {
+    "atlas": "complete13",
+    "tile": 9,
+    "hint": "මී පැණි කටට ගත්විට මිහිරි රසක්. ඒ පැණි රස 甘.",
+    "scene": "a child tasting a spoonful of golden honey"
+  },
+  "換": {
+    "atlas": "complete13",
+    "tile": 10,
+    "hint": "නිල් කෝප්පය දී රතු කෝප්පය ගන්නවා. එකිනෙක හුවමාරු කිරීම 換.",
+    "scene": "two hands exchanging a blue cup and a red cup"
+  },
+  "療": {
+    "atlas": "complete13",
+    "tile": 11,
+    "hint": "වෛද්‍යවරයා රෝගියාගේ අතට ප්‍රතිකාර කරනවා. සුව කිරීම සඳහා කරන ප්‍රතිකාරය 療.",
+    "scene": "a caring doctor treating a patient's bandaged arm"
+  },
+  "般": {
+    "atlas": "complete13",
+    "tile": 12,
+    "hint": "ඔරුවේ බොහෝ සාමාන්‍ය බඩු ගෙන යනවා. එක් විශේෂයක් නොව පොදුවේ යන 一般 අදහස 般.",
+    "scene": "many ordinary baskets carried together on a small boat"
+  },
+  "依": {
+    "atlas": "complete13",
+    "tile": 13,
+    "hint": "දරුවා ආරක්ෂාවට දෙමාපියාට හේත්තු වෙනවා. වෙන කෙනෙකු මත රඳා පවතින හැටි 依.",
+    "scene": "a little child leaning safely against a parent's coat"
+  },
+  "漁": {
+    "atlas": "complete13",
+    "tile": 14,
+    "hint": "ගඟට දැල දමා මාළුවෙක් අල්ලනවා. වතුරේ මාළු ඇල්ලීම 漁.",
+    "scene": "a fisher catching one fish with a net beside a river"
+  },
+  "募": {
+    "atlas": "complete13",
+    "tile": 15,
+    "hint": "දැනුම්දීම දැක අලුත් සාමාජිකයන් එකතු වෙනවා. පිරිසක් හෝ දායකත්වයක් රැස් කිරීම 募.",
+    "scene": "people gathering to join a volunteer team at a plain notice board"
+  },
+  "湾": {
+    "atlas": "complete14",
+    "tile": 0,
+    "hint": "ගොඩබිම වක්‍ර වී මුහුදු වතුර ඇතුළට එනවා. ආරක්ෂිත ඒ බොක්ක 湾.",
+    "scene": "a curved bay sheltering a small boat between two headlands"
+  },
+  "爆": {
+    "atlas": "complete14",
+    "tile": 1,
+    "hint": "උණු වූ බඩඉරිඟු ඇටය එකවර පුපුරනවා. ඇතුළේ බලයෙන් පිටතට පිපිරීම 爆.",
+    "scene": "a harmless popcorn kernel bursting into fluffy popcorn"
+  },
+  "跡": {
+    "atlas": "complete14",
+    "tile": 2,
+    "hint": "කෙනා ගියාට මැටි මත පා සලකුණු ඉතිරි වෙලා. ගමනෙන් ඉතිරි වූ සලකුණු 跡.",
+    "scene": "a trail of footprints left in soft red clay"
+  },
+  "香": {
+    "atlas": "complete14",
+    "tile": 3,
+    "hint": "අලුතින් පිසූ බත් බඳුනෙන් සුවඳ එනවා. නාසයට දැනෙන හොඳ සුවඳ 香.",
+    "scene": "fragrant steam rising from a bowl of freshly cooked rice"
+  },
+  "兆": {
+    "atlas": "complete14",
+    "tile": 4,
+    "hint": "වසන්තය එන්න කලින් පුංචි පැළයක් මතු වෙනවා. ඉදිරියේ දේක පූර්ව ලකුණ 兆.",
+    "scene": "a tiny green shoot emerging as the first sign of spring"
+  },
+  "齢": {
+    "atlas": "complete14",
+    "tile": 5,
+    "hint": "දරුවාත් වැඩිහිටියාත් වයසින් වෙනස්. උපන් දින එකතු වෙද්දී වැඩිවන වයස 齢.",
+    "scene": "a smiling elder beside a birthday cake and a growing child"
+  },
+  "刊": {
+    "atlas": "complete14",
+    "tile": 6,
+    "hint": "අලුත් පොත මුද්‍රණයෙන් එළියට එනවා. පාඨකයන්ට නිකුත් කරන ප්‍රකාශනය 刊.",
+    "scene": "a freshly printed book emerging from a printing press"
+  },
+  "傾": {
+    "atlas": "complete14",
+    "tile": 7,
+    "hint": "කුඩයත් කෙනාත් එක පැත්තකට ඇලවෙලා. සෘජුව නොව නැඹුරු වී ඇති හැටි 傾.",
+    "scene": "a person leaning to one side with a tilted umbrella"
+  },
+  "奥": {
+    "atlas": "complete14",
+    "tile": 8,
+    "hint": "කාමරයේ ඉදිරිපසින් නොව බොහෝ ඇතුළත පහන පෙනෙනවා. ගැඹුරු ඇතුළු පැත්ත 奥.",
+    "scene": "a small lamp glowing in the far interior of a deep room"
+  },
+  "贈": {
+    "atlas": "complete14",
+    "tile": 9,
+    "hint": "තෑග්ග ලස්සනට ඔතා යාළුවාට දෙනවා. තමන් සතු දෙයක් තෑගි කිරීම 贈.",
+    "scene": "a person offering a carefully wrapped gift to a friend"
+  },
+  "超": {
+    "atlas": "complete14",
+    "tile": 10,
+    "hint": "බාධකයට වඩා ඉහළින් පැන එය ඉක්මවනවා. සීමාවටත් එහා යන හැටි 超.",
+    "scene": "a runner leaping higher than a low barrier"
+  },
+  "雇": {
+    "atlas": "complete14",
+    "tile": 11,
+    "hint": "කඩේ වැඩට අලුත් සේවකයෙක් පිළිගන්නවා. කෙනෙකු රැකියාවට බඳවා ගැනීම 雇.",
+    "scene": "a shop owner welcoming a new worker through the doorway"
+  },
+  "片": {
+    "atlas": "complete14",
+    "tile": 12,
+    "hint": "සම්පූර්ණ පිඟානෙන් එක් කැබැල්ලක් වෙන්වෙලා. තනි පැත්ත හෝ කැබැල්ල 片.",
+    "scene": "one broken half of a ceramic plate beside its matching half"
+  },
+  "群": {
+    "atlas": "complete14",
+    "tile": 13,
+    "hint": "බැටළුවන් තනිව නොව රංචුවක් ලෙස එකතු වෙලා. එම සමූහය 群.",
+    "scene": "a flock of fluffy sheep gathered around one shepherd"
+  },
+  "埋": {
+    "atlas": "complete14",
+    "tile": 14,
+    "hint": "පෙට්ටිය වළට දමා පසින් වහනවා. පස් යට වළලා තැබීම 埋.",
+    "scene": "a hand covering a small treasure box with soil"
+  },
+  "駐": {
+    "atlas": "complete14",
+    "tile": 15,
+    "hint": "වාහනයත් කණුවට බැඳි අශ්වයාත් එක තැන නතර වෙලා. නවතා රැඳී සිටීම 駐.",
+    "scene": "a parked little car beside a horse tied to a post"
+  },
+  "柱": {
+    "atlas": "complete15",
+    "tile": 0,
+    "hint": "වහලේ බර තනි ලී කණුවක් දරනවා. ගොඩනැගිල්ල රඳවන කුළුණ 柱.",
+    "scene": "a sturdy wooden pillar holding up a porch roof"
+  },
+  "鋭": {
+    "atlas": "complete15",
+    "tile": 1,
+    "hint": "ලෝහ අග ඉතා උල් වී දිලිසෙනවා. පහසුවෙන් ඇනෙන තියුණු බව 鋭.",
+    "scene": "a sharply pointed metal pencil tip catching the light"
+  },
+  "殿": {
+    "atlas": "complete15",
+    "tile": 2,
+    "hint": "පුළුල් පඩිපෙළෙන් විශාල මාලිගා ශාලාවට යනවා. ගෞරවනීය ශාලාව හෝ මාලිගාව 殿.",
+    "scene": "a beautiful traditional palace hall with wide steps"
+  },
+  "薄": {
+    "atlas": "complete15",
+    "tile": 3,
+    "hint": "කොළය තුනී නිසා එළියත් හරහා පෙනෙනවා. තට්ටුව අඩු තුනී බව 薄.",
+    "scene": "a very thin translucent leaf held against sunlight"
+  },
+  "伺": {
+    "atlas": "complete15",
+    "tile": 4,
+    "hint": "අමුත්තා ගෞරවයෙන් නැමී විමසනවා. ආචාරශීලීව යාම හෝ ඇසීම 伺.",
+    "scene": "a polite visitor bowing and asking a question at a doorway"
+  },
+  "炭": {
+    "atlas": "complete15",
+    "tile": 5,
+    "hint": "දැව ගින්නේ වෙනස් වී කළු අඟුරු ඉතිරිවෙලා. ඒ කළු ඉන්ධනය 炭.",
+    "scene": "black charcoal pieces beside a cooled wooden fire"
+  },
+  "包": {
+    "atlas": "complete15",
+    "tile": 6,
+    "hint": "පෙට්ටිය වටා රෙද්ද ගෙන වහනවා. දෙයක් සම්පූර්ණයෙන් ඔතන හැටි 包.",
+    "scene": "two hands wrapping a small box in soft cloth"
+  },
+  "衣": {
+    "atlas": "complete15",
+    "tile": 7,
+    "hint": "ඇඳුම් කණුවේ ලස්සනට ඇඳුම එල්ලා තියෙනවා. ශරීරය ආවරණය කරන衣 ඇඳුම මතක තබන්න.",
+    "scene": "a simple traditional robe hanging neatly on a stand"
+  },
+  "鉱": {
+    "atlas": "complete15",
+    "tile": 8,
+    "hint": "ගල් කැබැල්ල ඇතුළේ ලෝහය දිලිසෙනවා. පතලෙන් ලැබෙන ලෝපස් 鉱.",
+    "scene": "a miner holding a rock with glittering metallic ore"
+  },
+  "双": {
+    "atlas": "complete15",
+    "tile": 9,
+    "hint": "අත් දෙකට ගැළපෙන අත්වැසුම් දෙකක්. එකට යන යුගලය 双.",
+    "scene": "two matching mittens held by two hands"
+  },
+  "床": {
+    "atlas": "complete15",
+    "tile": 10,
+    "hint": "ලී බිම මත නිදාගන්න ඇඳක්. බිම සහ නිදන ඇඳ යන අර්ථ දෙක 床.",
+    "scene": "a low wooden bed on a smooth wooden floor"
+  },
+  "掘": {
+    "atlas": "complete15",
+    "tile": 11,
+    "hint": "වගාකරු නැමී උදැල්ලෙන් පස ඉවත් කරනවා. බිම හාරන ක්‍රියාව 掘.",
+    "scene": "a gardener bending down and digging a hole with a shovel"
+  },
+  "泊": {
+    "atlas": "complete15",
+    "tile": 12,
+    "hint": "රෑ වෙද්දී ගමන්කරු වතුර ළඟ සුදු නවාතැනේ නවතිනවා. එක් රාත්‍රියක් නවාතැන් ගැනීම 泊.",
+    "scene": "a small white inn beside water under a night sky"
+  },
+  "荒": {
+    "atlas": "complete15",
+    "tile": 13,
+    "hint": "කලින් වගාව තිබුණත් දැන් පාලුවට වල් වැවිලා. රළු හා අත්හැරුණු තත්ත්වය 荒.",
+    "scene": "an abandoned field with wild weeds and rough broken ground"
+  },
+  "袋": {
+    "atlas": "complete15",
+    "tile": 14,
+    "hint": "නැමූ ඇඳුම් රෙදි මල්ලට දමනවා. දේවල් දමාගෙන යන මල්ල 袋.",
+    "scene": "a soft cloth bag filled with folded clothes"
+  },
+  "珍": {
+    "atlas": "complete15",
+    "tile": 15,
+    "hint": "සාමාන්‍ය මුතු අතර මේ මුතුව වෙනස් හා අගනා. දුර්ලභ වටිනා බව 珍.",
+    "scene": "one unusual iridescent pearl displayed in an open shell"
+  },
+  "籍": {
+    "atlas": "complete16",
+    "tile": 0,
+    "hint": "අලුත් සාමාජිකයාගේ විස්තර ලේඛනයට දමනවා. ලේඛනගත සාමාජිකත්වය 籍.",
+    "scene": "a registrar placing a person's portrait card into a membership book"
+  },
+  "刷": {
+    "atlas": "complete16",
+    "tile": 1,
+    "hint": "පින්තූරය කඩදාසිය මත නැවත නැවත මුද්‍රණය වෙනවා. පිටපත් මුද්‍රණය කිරීම 刷.",
+    "scene": "a small press stamping repeated pictures onto paper"
+  },
+  "封": {
+    "atlas": "complete16",
+    "tile": 2,
+    "hint": "ලියුම් කවරය වසා මුද්‍රාව තබනවා. ඇතුළට අත නොයන ලෙස වසා තැබීම 封.",
+    "scene": "a hand sealing an envelope with a red wax seal"
+  },
+  "筒": {
+    "atlas": "complete16",
+    "tile": 3,
+    "hint": "උණ දණ්ඩ ඇතුළ හිස් දිග නළයක්. සිලින්ඩර හැඩ නළය 筒.",
+    "scene": "a hollow bamboo cylinder with both open ends visible"
+  },
+  "柔": {
+    "atlas": "complete16",
+    "tile": 4,
+    "hint": "අත්ත නැමුණත් කැඩෙන්නේ නැහැ. මෘදු හා නම්‍යශීලී හැටි 柔.",
+    "scene": "a flexible willow branch bending gently without breaking"
+  },
+  "沈": {
+    "atlas": "complete16",
+    "tile": 5,
+    "hint": "ගල වතුර මතුපිට නොරැඳී පතුලට යනවා. වතුර යට ගිලීම 沈.",
+    "scene": "a smooth heavy stone sinking below clear water"
+  },
+  "辛": {
+    "atlas": "complete16",
+    "tile": 6,
+    "hint": "මිරිස් කෑවිට කටට තද සැර දැනෙනවා. සැර හෝ දුෂ්කර හැඟීම 辛.",
+    "scene": "a bright red chili pepper beside a person reacting to spicy food"
+  },
+  "匹": {
+    "atlas": "complete16",
+    "tile": 7,
+    "hint": "කුඩා බළල් පැටවුන් එකින් එක ගණන් කරනවා. කුඩා සතුන් ගණන් කරන පදය 匹.",
+    "scene": "three little kittens lined up to be counted"
+  },
+  "叫": {
+    "atlas": "complete16",
+    "tile": 8,
+    "hint": "දරුවා ඈත යාළුවාට හඬ නගා කතා කරනවා. කටින් තදින් කෑගැසීම 叫.",
+    "scene": "a child calling loudly across a mountain valley"
+  },
+  "涙": {
+    "atlas": "complete16",
+    "tile": 9,
+    "hint": "ඇසෙන් වතුර බිංදුවක් කම්මුලට ගලායනවා. ඒ කඳුළු බිංදුව 涙.",
+    "scene": "a single tear rolling down a child's cheek"
+  },
+  "缶": {
+    "atlas": "complete16",
+    "tile": 10,
+    "hint": "ලෝහ ටින් එකේ පියන ඇරලා. ආහාර තබන එම ටින් බඳුන 缶.",
+    "scene": "an open metal food tin with its lid folded back"
+  },
+  "粒": {
+    "atlas": "complete16",
+    "tile": 11,
+    "hint": "සහල් ගොඩෙන් එක් කුඩා ඇටයක් විශාල කර බලනවා. කුඩා අංශුව හෝ ඇටය 粒.",
+    "scene": "a magnifying glass showing a single rice grain"
+  },
+  "塔": {
+    "atlas": "complete16",
+    "tile": 12,
+    "hint": "කුඩා උයනෙන් තට්ටු ගණනක් උඩට නැඟුණු කුළුණක්. ඒ උස ගොඩනැගිල්ල 塔.",
+    "scene": "a tall tiered pagoda rising above a small garden"
+  },
+  "肌": {
+    "atlas": "complete16",
+    "tile": 13,
+    "hint": "අතේ සම මෘදුව ස්පර්ශ කරනවා. ශරීරයේ පිටත දැනෙන සම 肌.",
+    "scene": "a hand gently touching the smooth skin of a forearm"
+  },
+  "曇": {
+    "atlas": "complete16",
+    "tile": 14,
+    "hint": "හිරු තිබුණත් වලාකුළ එය වහනවා. හිරු ආවරණය කළ වලාකුළු කාලගුණය 曇.",
+    "scene": "a bright sun partly hidden behind a thick cloud"
+  },
+  "磨": {
+    "atlas": "complete16",
+    "tile": 15,
+    "hint": "මොට ගල අතුල්ලද්දී එක් පැත්තක් දිලිසෙනවා. උත්සාහයෙන් ඔප දැමීම 磨.",
+    "scene": "a craftsperson polishing a dull stone until one side shines"
+  },
+  "湿": {
+    "atlas": "complete17",
+    "tile": 0,
+    "hint": "හිරු එළිය තිබුණත් තණකොළ තවම තෙතයි. ජලය රැඳුණු තෙත් බව 湿.",
+    "scene": "wet grass sparkling with moisture beneath soft sunshine"
+  },
+  "硬": {
+    "atlas": "complete17",
+    "tile": 1,
+    "hint": "මිටිය ගලට වැදුණත් ගල නොනැමෙනවා. පහසුවෙන් වෙනස් නොවන තද බව 硬.",
+    "scene": "a wooden mallet bouncing off a very hard gray stone"
+  },
+  "鈍": {
+    "atlas": "complete17",
+    "tile": 2,
+    "hint": "පාන් මෘදු වුණත් තලය කපන්නේ නැහැ. තියුණු නොව මොට වී ඇති බව 鈍.",
+    "scene": "a blunt metal knife failing to cut a soft loaf of bread"
+  },
+  "涼": {
+    "atlas": "complete17",
+    "tile": 3,
+    "hint": "උණු දවසේ ගඟ ළඟ සිසිල් සුළඟ දැනෙනවා. සැපදායක සිසිල් බව 涼.",
+    "scene": "a person cooling beside a stream in a gentle breeze"
+  },
+  "零": {
+    "atlas": "complete17",
+    "tile": 4,
+    "hint": "ගණන් පුවරුවේ එක ගුලියක්වත් නැහැ. කිසිවක් නැති බිංදුව 零.",
+    "scene": "an empty counting tray with no marbles left and a round zero-shaped ring"
+  },
+  "綿": {
+    "atlas": "complete17",
+    "tile": 5,
+    "hint": "කපු ගෙඩියෙන් මෘදු තන්තු අරගෙන නූල් හදනවා. රෙදි සඳහා යොදන කපු 綿.",
+    "scene": "fluffy cotton bolls beside a spool of soft thread"
+  },
+  "帽": {
+    "atlas": "complete17",
+    "tile": 6,
+    "hint": "හිස හිරුට නොදැවෙන්න තොප්පිය දමනවා. හිස ආවරණය කරන 帽.",
+    "scene": "a cheerful child wearing a wide-brimmed fabric hat"
+  },
+  "憎": {
+    "atlas": "complete17",
+    "tile": 7,
+    "hint": "හදවතේ අකමැත්ත තියුණු කටු වගේ වෙලා. දැඩිව වෛර කරන හැඟීම 憎.",
+    "scene": "two people turned away with a dark prickly heart between them"
+  },
+  "滴": {
+    "atlas": "complete17",
+    "tile": 8,
+    "hint": "කොළ අගින් එක වතුර බිංදුවක් වැටෙනවා. වැටෙන ඒ කුඩා බිංදුව 滴.",
+    "scene": "one clear drop falling from a leaf into a tiny puddle"
+  },
+  "畳": {
+    "atlas": "complete17",
+    "tile": 9,
+    "hint": "තතමි පැදුරු පිළිවෙළට බිම අතුරලා. පැදුරත් නැවීමත් 畳 සමඟ මතක තබන්න.",
+    "scene": "neatly arranged tatami mats beside a folded cloth"
+  },
+  "畜": {
+    "atlas": "complete17",
+    "tile": 10,
+    "hint": "ගොවිපළේ සතුන් ආහාර දී ඇති කරනවා. මිනිසා ඇති කරන පශු සම්පත් 畜.",
+    "scene": "a farmer caring for cows and chickens inside a fenced field"
+  },
+  "溶": {
+    "atlas": "complete17",
+    "tile": 11,
+    "hint": "සීනි කැටය වතුරේ පෙනෙන්නේ නැතිව දියවෙනවා. ද්‍රව්‍යයක් දියරයට මිශ්‍රව දියවීම 溶.",
+    "scene": "a sugar cube dissolving into a glass of water"
+  },
+  "踊": {
+    "atlas": "complete17",
+    "tile": 12,
+    "hint": "සංගීතයට පාද රිද්මයෙන් චලනය වෙනවා. ශරීරය රිද්මයට නටන ක්‍රියාව 踊.",
+    "scene": "a dancer lifting one foot to lively music"
+  },
+  "賢": {
+    "atlas": "complete17",
+    "tile": 13,
+    "hint": "දරුවා හොඳින් සිතා ගැටලුව විසඳනවා. වටිනා දේ රකින්නත් දන්න බුද්ධිමත් බව 賢.",
+    "scene": "a wise child solving a wooden puzzle while protecting a little treasure box"
+  },
+  "咲": {
+    "atlas": "complete17",
+    "tile": 14,
+    "hint": "වැසුණු පොහොට්ටුව දිගහැර මල පිපෙනවා. මලක් විවෘත වන මොහොත 咲.",
+    "scene": "a flower bud opening into a bright blossom"
+  },
+  "塗": {
+    "atlas": "complete17",
+    "tile": 15,
+    "hint": "බුරුසුවෙන් තීන්ත බිත්තිය මත ආලේප කරනවා. පිටතට ද්‍රව්‍යයක් ගෑම 塗.",
+    "scene": "a paintbrush spreading fresh blue paint over a plain wall"
+  },
+  "召": {
+    "atlas": "complete18",
+    "tile": 0,
+    "hint": "දොර ළඟ කෙනා අත වනා යාළුවා කැඳවනවා. තමන් ළඟට එන්න කියන අදහස 召.",
+    "scene": "a person at a doorway beckoning a friend closer"
+  },
+  "挟": {
+    "atlas": "complete18",
+    "tile": 1,
+    "hint": "කාඩ් එක ඇඟිලි දෙක මැද තද කර අල්ලනවා. දෙපැත්තෙන් මැදට ගෙන අල්ලාගැනීම 挟.",
+    "scene": "two fingertips pinching a small card between them"
+  },
+  "枯": {
+    "atlas": "complete18",
+    "tile": 2,
+    "hint": "පැරණි ගසට වතුර නැතිව කොළ මැලවෙනවා. පැළය වියළී පණ නැතිවීම 枯.",
+    "scene": "an old tree with dry drooping leaves beside a dry watering can"
+  },
+  "沸": {
+    "atlas": "complete18",
+    "tile": 3,
+    "hint": "කේතලයේ වතුර බුබුළු දමමින් උතුරනවා. තාපයෙන් උතුරන තත්ත්වය 沸.",
+    "scene": "a kettle of water boiling with visible bubbles and steam"
+  },
+  "濯": {
+    "atlas": "complete18",
+    "tile": 4,
+    "hint": "රෙද්ද වතුරේ සෝදා සබන් ඉවත් කරනවා. වතුරෙන් සෝදා පිරිසිදු කිරීම 濯.",
+    "scene": "hands rinsing a shirt in a tub of clean water"
+  },
+  "燥": {
+    "atlas": "complete18",
+    "tile": 5,
+    "hint": "උණුසුමෙන් දැව කැබලිවල තෙත නැතිවෙනවා. තාපයෙන් වියළන අදහස 燥.",
+    "scene": "warm air from a small heater drying damp wooden sticks"
+  },
+  "瓶": {
+    "atlas": "complete18",
+    "tile": 6,
+    "hint": "මල තැබූ දිග බෙල්ලක් ඇති වීදුරු බඳුන. එම බෝතලය 瓶.",
+    "scene": "a clear glass bottle holding a single flower"
+  },
+  "肯": {
+    "atlas": "complete18",
+    "tile": 7,
+    "hint": "කෙනා හිස නමා එකඟ බව කියනවා. අනුමත කර එකඟ වීම 肯.",
+    "scene": "a smiling person nodding in agreement with a gentle thumbs-up"
+  },
+  "脂": {
+    "atlas": "complete18",
+    "tile": 8,
+    "hint": "තෙල් සහ බටර් වැනි ආහාර මේදය මතක් කරයි. ශරීරයේත් තිබෙන මේදය 脂.",
+    "scene": "a small spoonful of butter beside a simple body silhouette"
+  },
+  "膚": {
+    "atlas": "complete18",
+    "tile": 9,
+    "hint": "ශරීරය වටා ආරක්ෂිත පිට ආවරණයක් තියෙනවා. ඒ සම මතුපිට 膚.",
+    "scene": "a close view of layered skin represented as a soft protective surface"
+  },
+  "軒": {
+    "atlas": "complete18",
+    "tile": 10,
+    "hint": "ගෙවල් එකින් එක ගණන් කරනවා; වහලේ අගත් ඉදිරියට නෙරා තියෙනවා. ගෙවල් ගණන් කරන 軒.",
+    "scene": "a row of separate little houses with projecting roof eaves"
+  },
+  "軟": {
+    "atlas": "complete18",
+    "tile": 11,
+    "hint": "රෝදය බරට ටිකක් මෘදුව නැමෙනවා. පහසුවෙන් හැඩය වෙනස් වන මෘදු බව 軟.",
+    "scene": "a soft rubber wheel gently squashing under light pressure"
+  },
+  "郊": {
+    "atlas": "complete18",
+    "tile": 12,
+    "hint": "නගරයේ උස ගොඩනැගිලි ඈත; මෙහි නිහඬ ගෙවල් හා කුඹුරු. නගරයෙන් පිටත 郊.",
+    "scene": "quiet small houses and fields outside a distant city skyline"
+  },
+  "隅": {
+    "atlas": "complete18",
+    "tile": 13,
+    "hint": "බළලා බිත්ති දෙක හමුවන කෙළවරේ ඉන්නවා. එම කුඩා මුල්ල 隅.",
+    "scene": "a little cat sitting snugly in the corner of a room"
+  },
+  "隻": {
+    "atlas": "complete18",
+    "tile": 14,
+    "hint": "වරායේ නැව් එකින් එක ගණන් කරනවා. නැව් ගණන් කිරීමේ පදය 隻.",
+    "scene": "a person counting individual boats in a small harbor"
+  },
+  "今": {
+    "atlas": "complete18",
+    "tile": 15,
+    "hint": "ඔරලෝසුවේ මේ මොහොතට ඇඟිල්ල යොමු කරනවා. කලින් හෝ පසුව නොව දැන් 今.",
+    "scene": "a hand pointing to the present moment on a clock"
+  },
+  "氏": {
+    "atlas": "complete19",
+    "tile": 0,
+    "hint": "පවුලේ අය පොදු වාසගම් පත අල්ලගෙන. පුද්ගල නාමය හෝ වාසගමට සම්බන්ධ 氏.",
+    "scene": "a family holding one shared blank name plaque"
+  },
+  "困": {
+    "atlas": "complete19",
+    "tile": 1,
+    "hint": "ගස කොටුවට හිර වී වැඩෙන්න බැහැ. 木 ගස 囗 තුළ අපහසුතාවට පත්වීම 困.",
+    "scene": "a tree trapped tightly inside a square fence"
+  },
+  "左": {
+    "atlas": "complete19",
+    "tile": 2,
+    "hint": "දරුවා වම් අත උස්සනවා. තම වම් අතට 左 බැඳගන්න; පිටුපසින් බලන නිසා පැත්ත පැහැදිලියි.",
+    "scene": "a child clearly raising their own left hand seen from behind"
+  },
+  "作": {
+    "atlas": "complete19",
+    "tile": 3,
+    "hint": "හිස් මැටි කැබැල්ලෙන් භාවිත කළ හැකි බඳුනක් සාදනවා. අලුත් දෙයක් නිර්මාණය කිරීම 作.",
+    "scene": "a person making a clay bowl at a worktable"
+  },
+  "三": {
+    "atlas": "complete19",
+    "tile": 4,
+    "hint": "ලී දඬු තුනක් එක මත එක සමාන්තරව. රේඛා තුනම ගණන් කර 三 තුන මතක් කරන්න.",
+    "scene": "three horizontal wooden sticks stacked evenly one above another"
+  },
+  "山": {
+    "atlas": "complete19",
+    "tile": 5,
+    "hint": "මැද කඳු මුදුන උසයි; දෙපස කුඩා මුදුන්. ඒ කඳු රූපය 山 හැඩයට ගළපන්න.",
+    "scene": "three mountain peaks with the central peak tallest"
+  },
+  "子": {
+    "atlas": "complete19",
+    "tile": 6,
+    "hint": "දරුවා දෑත් දෙපසට විහිදුවනවා. ඒ දරුවාගේ රූපය 子 සමඟ බැඳගන්න.",
+    "scene": "a happy child stretching both arms wide"
+  },
+  "仕": {
+    "atlas": "complete19",
+    "tile": 7,
+    "hint": "සේවකයා පිළිවෙළට තම වැඩේ කරනවා. කෙනෙකුට සේවය කර වැඩ කිරීම 仕.",
+    "scene": "a helpful worker serving tea at a tidy counter"
+  },
+  "四": {
+    "atlas": "complete19",
+    "tile": 8,
+    "hint": "කොටු තැටිය ඇතුළේ ගුලි හතරක්. එකින් එක ගණන් කර 四 හතර මතක් කරන්න.",
+    "scene": "four small marbles arranged inside a square tray"
+  },
+  "市": {
+    "atlas": "complete19",
+    "tile": 9,
+    "hint": "නගරයේ වෙළඳපොළට මිනිස්සු එකතු වෙනවා. නගරයත් වෙළඳපොළත් 市.",
+    "scene": "a busy little city market with several colorful stalls"
+  },
+  "私": {
+    "atlas": "complete19",
+    "tile": 10,
+    "hint": "කෙනා තම පපුවට අත තබා මම කියනවා. තමන්ට අයත් පෞද්ගලික දෙයත් 私.",
+    "scene": "a person pointing gently at their own chest with a private little bag"
+  },
+  "使": {
+    "atlas": "complete19",
+    "tile": 11,
+    "hint": "උපකරණය අරගෙන පුටුවේ වැඩේ කරනවා. යමක් කාර්යයකට භාවිත කිරීම 使.",
+    "scene": "a person using a simple hand tool to fix a small stool"
+  },
+  "始": {
+    "atlas": "complete19",
+    "tile": 12,
+    "hint": "ධාවකයා පළමු පියවර දමන්න සූදානම්. වැඩක් පටන් ගන්නා ආරම්භය 始.",
+    "scene": "a runner poised at the starting line before the first step"
+  },
+  "姉": {
+    "atlas": "complete19",
+    "tile": 13,
+    "hint": "අක්කා පොඩි දරුවාට උදව් කරනවා. තමන්ට වඩා වැඩිමහල් සහෝදරිය 姉.",
+    "scene": "an older sister helping a younger child tie their shoes"
+  },
+  "思": {
+    "atlas": "complete19",
+    "tile": 14,
+    "hint": "සිත තුළ හදවතත් කුඹුරක් වැනි කොටුවත් මවාගන්නවා. 田 ඉහළ සහ 心 පහළ එකට බැඳ සිතීම 思.",
+    "scene": "a person thinking with a heart and a square field inside a thought bubble"
+  },
+  "紙": {
+    "atlas": "complete19",
+    "tile": 15,
+    "hint": "ලියන්න සුදු පත්‍රයක් දිගහැරලා. 糸 නූලක් වගේ සියුම් තන්තු ඇති කඩදාසිය 紙.",
+    "scene": "a fresh white sheet of paper beside a small spool of thread"
+  },
+  "字": {
+    "atlas": "complete20",
+    "tile": 0,
+    "hint": "වහල යට දරුවා අකුරු ඉගෙනගන්නවා. 宀 යට 子 දරුවාගේ අක්ෂරය 字.",
+    "scene": "a child learning to write under the roof of a little schoolhouse"
+  },
+  "次": {
+    "atlas": "complete20",
+    "tile": 1,
+    "hint": "එක් ගලෙන් පසු ඊළඟ ගලට පනින්න සූදානම්. අනුපිළිවෙළේ ඊළඟ එක 次.",
+    "scene": "two stepping stones with a child preparing for the next one"
+  },
+  "耳": {
+    "atlas": "complete20",
+    "tile": 2,
+    "hint": "හඬ රැලි කණට එනවා. අසන්න යොදන ශරීර කොටස 耳.",
+    "scene": "a friendly close view of a human ear with gentle sound waves"
+  },
+  "自": {
+    "atlas": "complete20",
+    "tile": 3,
+    "hint": "කණ්ණාඩියෙන් තමන්වම බලනවා. අනුන් නොව තමන්ම යන අදහස 自.",
+    "scene": "a person looking at their own reflection and pointing to themselves"
+  },
+  "事": {
+    "atlas": "complete20",
+    "tile": 4,
+    "hint": "කරන්න තිබෙන වැඩ කිහිපය මේසයේ පිළිවෙළට තබනවා. එක් කටයුත්තක් හෝ සිද්ධියක් 事.",
+    "scene": "a person organizing several small task objects on a desk"
+  },
+  "持": {
+    "atlas": "complete20",
+    "tile": 5,
+    "hint": "බෑග් එක අතේ හොඳින් අල්ලාගෙන ඉන්නවා. අතේ තබාගෙන සතුව තිබීම 持.",
+    "scene": "a hand securely holding the handle of a small bag"
+  },
+  "時": {
+    "atlas": "complete20",
+    "tile": 6,
+    "hint": "හිරු පිහිටීමත් ඔරලෝසුවත් වේලාව පෙන්වනවා. 日 හිරු සහ 寺 මතකයට ගෙන 時 කාලය බැඳගන්න.",
+    "scene": "a sundial and a small temple clock marking the time"
+  },
+  "七": {
+    "atlas": "complete20",
+    "tile": 7,
+    "hint": "නූලේ පාට ගුලි හතක්. එකින් එක ගණන් කර හත 七 මතක තබන්න.",
+    "scene": "seven colored beads threaded on a curved cord"
+  },
+  "室": {
+    "atlas": "complete20",
+    "tile": 8,
+    "hint": "වහල යට මේසයක් සහ පහනක් ඇති පුංචි කාමරයක්. ජීවත්වන හෝ ඉගෙනගන්නා කාමරය 室.",
+    "scene": "a cozy room under a roof with a desk and a lamp"
+  },
+  "質": {
+    "atlas": "complete20",
+    "tile": 9,
+    "hint": "පුටු දෙකේ ශක්තිය සසඳා හොඳ එක තෝරනවා. පෙනුමට වඩා ද්‍රව්‍යයේ ගුණය 質.",
+    "scene": "a craftsperson comparing a strong wooden chair with a flimsy one"
+  },
+  "社": {
+    "atlas": "complete20",
+    "tile": 10,
+    "hint": "මිනිස්සු එකම ආයතනයේ එක්ව වැඩ කරනවා. කණ්ඩායමක් ලෙස කටයුතු කරන සමාගම 社.",
+    "scene": "a small company office with coworkers gathered beside a shrine-like garden"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "checked": 107,
+  "dictionaryDate": "2026-11-16",
+  "normalization": "Katakana readings folded to hiragana before comparison",
+  "readingMismatches": [],
+  "notSeparateDictionaryEntries": [
+    "読み始める",
+    "二時間",
+    "三時間目"
+  ],
+  "matchedPairs": 104
+}

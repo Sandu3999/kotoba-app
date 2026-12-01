@@ -1,0 +1,31 @@
+{
+  "dictionary": "JMdict via scriptin/jmdict-simplified",
+  "dictionaryDate": "2026-11-16",
+  "release": "3.6.2+20261116213322",
+  "checkedPairs": 1095,
+  "matchedWrittenReadingPairs": 1090,
+  "readingMismatches": [],
+  "notListedAsSeparateEntries": [
+    {
+      "jp": "諸費用",
+      "reading": "しょひよう"
+    },
+    {
+      "jp": "同齢",
+      "reading": "どうれい"
+    },
+    {
+      "jp": "お伺いする",
+      "reading": "おうかがいする"
+    },
+    {
+      "jp": "完膚なき",
+      "reading": "かんぷなき"
+    },
+    {
+      "jp": "東京近郊",
+      "reading": "とうきょうきんこう"
+    }
+  ],
+  "scope": "Written form/reading verification only. Sinhala study glosses are original curated translations. No claim that this is all vocabulary or an N2-only list."
+}

@@ -1,0 +1,2524 @@
+{
+  "了": {
+    "reading": "りょう",
+    "meaning": "අවසන් වීම",
+    "strokeCount": 2
+  },
+  "丸": {
+    "reading": "まる",
+    "meaning": "වටකුරු",
+    "strokeCount": 3
+  },
+  "玉": {
+    "reading": "たま",
+    "meaning": "මැණික / ගෝලය",
+    "strokeCount": 5
+  },
+  "久": {
+    "reading": "ひさしい",
+    "meaning": "දිගු කාලයක්",
+    "strokeCount": 3
+  },
+  "戸": {
+    "reading": "と",
+    "meaning": "දොර",
+    "strokeCount": 4
+  },
+  "毛": {
+    "reading": "け",
+    "meaning": "රෝම / ලොම්",
+    "strokeCount": 4
+  },
+  "央": {
+    "reading": "おう",
+    "meaning": "මැද",
+    "strokeCount": 5
+  },
+  "氷": {
+    "reading": "こおり",
+    "meaning": "අයිස්",
+    "strokeCount": 5
+  },
+  "皮": {
+    "reading": "かわ",
+    "meaning": "සම / පොත්ත",
+    "strokeCount": 5
+  },
+  "皿": {
+    "reading": "さら",
+    "meaning": "පිඟාන",
+    "strokeCount": 5
+  },
+  "竹": {
+    "reading": "たけ",
+    "meaning": "උණ ගස",
+    "strokeCount": 6
+  },
+  "糸": {
+    "reading": "いと",
+    "meaning": "නූල",
+    "strokeCount": 6
+  },
+  "虫": {
+    "reading": "むし",
+    "meaning": "කෘමියා",
+    "strokeCount": 6
+  },
+  "村": {
+    "reading": "むら",
+    "meaning": "ගම",
+    "strokeCount": 7
+  },
+  "貝": {
+    "reading": "かい",
+    "meaning": "බෙල්ලා / කටුව",
+    "strokeCount": 7
+  },
+  "池": {
+    "reading": "いけ",
+    "meaning": "පොකුණ",
+    "strokeCount": 6
+  },
+  "羽": {
+    "reading": "は",
+    "meaning": "පියාපත් / පිහාටු",
+    "strokeCount": 6
+  },
+  "角": {
+    "reading": "かど",
+    "meaning": "කොන / අඟ",
+    "strokeCount": 7
+  },
+  "谷": {
+    "reading": "たに",
+    "meaning": "නිම්නය",
+    "strokeCount": 7
+  },
+  "麦": {
+    "reading": "むぎ",
+    "meaning": "තිරිඟු / බාර්ලි",
+    "strokeCount": 7
+  },
+  "林": {
+    "reading": "はやし",
+    "meaning": "කුඩා වනය",
+    "strokeCount": 8
+  },
+  "州": {
+    "reading": "す",
+    "meaning": "ප්‍රාන්තය / රාජ්‍යය",
+    "strokeCount": 6
+  },
+  "血": {
+    "reading": "ち",
+    "meaning": "රුධිරය",
+    "strokeCount": 6
+  },
+  "星": {
+    "reading": "ほし",
+    "meaning": "තාරකාව",
+    "strokeCount": 9
+  },
+  "札": {
+    "reading": "ふだ",
+    "meaning": "මුදල් නෝට්ටුව / පත",
+    "strokeCount": 5
+  },
+  "辺": {
+    "reading": "あたり",
+    "meaning": "අසල / අවට",
+    "strokeCount": 5
+  },
+  "弱": {
+    "reading": "よわい",
+    "meaning": "දුර්වල",
+    "strokeCount": 10
+  },
+  "黄": {
+    "reading": "き",
+    "meaning": "කහ පැහැය",
+    "strokeCount": 11
+  },
+  "森": {
+    "reading": "もり",
+    "meaning": "ඝන වනාන්තරය",
+    "strokeCount": 12
+  },
+  "雲": {
+    "reading": "くも",
+    "meaning": "වලාකුළ",
+    "strokeCount": 12
+  },
+  "県": {
+    "reading": "かける",
+    "meaning": "ජපානයේ පළාත",
+    "strokeCount": 9
+  },
+  "軽": {
+    "reading": "かるい",
+    "meaning": "සැහැල්ලු",
+    "strokeCount": 12
+  },
+  "農": {
+    "reading": "のう",
+    "meaning": "කෘෂිකර්මය",
+    "strokeCount": 13
+  },
+  "鉄": {
+    "reading": "くろがね",
+    "meaning": "යකඩ",
+    "strokeCount": 13
+  },
+  "算": {
+    "reading": "そろ",
+    "meaning": "ගණනය කිරීම",
+    "strokeCount": 14
+  },
+  "線": {
+    "reading": "すじ",
+    "meaning": "රේඛාව / මාර්ගය",
+    "strokeCount": 15
+  },
+  "仲": {
+    "reading": "なか",
+    "meaning": "සම්බන්ධතාව / අතර",
+    "strokeCount": 6
+  },
+  "低": {
+    "reading": "ひくい",
+    "meaning": "පහත් / අඩු",
+    "strokeCount": 7
+  },
+  "岸": {
+    "reading": "きし",
+    "meaning": "වෙරළ / ඉවුර",
+    "strokeCount": 8
+  },
+  "波": {
+    "reading": "なみ",
+    "meaning": "රැල්ල",
+    "strokeCount": 8
+  },
+  "拾": {
+    "reading": "ひろう",
+    "meaning": "අහුලා ගැනීම",
+    "strokeCount": 9
+  },
+  "秒": {
+    "reading": "びょう",
+    "meaning": "තත්පරය",
+    "strokeCount": 9
+  },
+  "競": {
+    "reading": "きそう",
+    "meaning": "තරග කිරීම",
+    "strokeCount": 20
+  },
+  "令": {
+    "reading": "れい",
+    "meaning": "නියෝගය",
+    "strokeCount": 5
+  },
+  "根": {
+    "reading": "ね",
+    "meaning": "මුල",
+    "strokeCount": 10
+  },
+  "倍": {
+    "reading": "ばい",
+    "meaning": "ගුණයක් / දෙගුණය",
+    "strokeCount": 10
+  },
+  "島": {
+    "reading": "しま",
+    "meaning": "දූපත",
+    "strokeCount": 10
+  },
+  "祭": {
+    "reading": "まつる",
+    "meaning": "උත්සවය / පූජාව",
+    "strokeCount": 11
+  },
+  "章": {
+    "reading": "しょう",
+    "meaning": "පරිච්ඡේදය",
+    "strokeCount": 11
+  },
+  "童": {
+    "reading": "わらべ",
+    "meaning": "දරුවා",
+    "strokeCount": 12
+  },
+  "階": {
+    "reading": "きざはし",
+    "meaning": "මහල / පඩිය",
+    "strokeCount": 12
+  },
+  "植": {
+    "reading": "うえる",
+    "meaning": "පැළ කිරීම",
+    "strokeCount": 12
+  },
+  "温": {
+    "reading": "あたたか",
+    "meaning": "උණුසුම්",
+    "strokeCount": 12
+  },
+  "湯": {
+    "reading": "ゆ",
+    "meaning": "උණු වතුර",
+    "strokeCount": 12
+  },
+  "短": {
+    "reading": "みじかい",
+    "meaning": "කෙටි",
+    "strokeCount": 12
+  },
+  "泉": {
+    "reading": "いずみ",
+    "meaning": "උල්පත",
+    "strokeCount": 9
+  },
+  "橋": {
+    "reading": "はし",
+    "meaning": "පාලම",
+    "strokeCount": 16
+  },
+  "緑": {
+    "reading": "みどり",
+    "meaning": "කොළ පැහැය",
+    "strokeCount": 14
+  },
+  "練": {
+    "reading": "ねる",
+    "meaning": "පුහුණු කිරීම",
+    "strokeCount": 14
+  },
+  "億": {
+    "reading": "おく",
+    "meaning": "මිලියන සියය",
+    "strokeCount": 15
+  },
+  "課": {
+    "reading": "か",
+    "meaning": "පාඩම / අංශය",
+    "strokeCount": 15
+  },
+  "賞": {
+    "reading": "ほめる",
+    "meaning": "ත්‍යාගය",
+    "strokeCount": 15
+  },
+  "輪": {
+    "reading": "わ",
+    "meaning": "රෝදය / වළල්ල",
+    "strokeCount": 15
+  },
+  "像": {
+    "reading": "ぞう",
+    "meaning": "රූපය / ප්‍රතිමාව",
+    "strokeCount": 14
+  },
+  "卒": {
+    "reading": "そっする",
+    "meaning": "උපාධිය ලැබීම / අවසන් කිරීම",
+    "strokeCount": 8
+  },
+  "協": {
+    "reading": "きょう",
+    "meaning": "සහයෝගය",
+    "strokeCount": 8
+  },
+  "周": {
+    "reading": "まわり",
+    "meaning": "වටය / අවට",
+    "strokeCount": 8
+  },
+  "囲": {
+    "reading": "かこむ",
+    "meaning": "වට කිරීම",
+    "strokeCount": 7
+  },
+  "固": {
+    "reading": "かためる",
+    "meaning": "තද / ස්ථිර",
+    "strokeCount": 8
+  },
+  "季": {
+    "reading": "き",
+    "meaning": "සෘතුව",
+    "strokeCount": 8
+  },
+  "希": {
+    "reading": "まれ",
+    "meaning": "දුර්ලභ / බලාපොරොත්තුව",
+    "strokeCount": 7
+  },
+  "材": {
+    "reading": "ざい",
+    "meaning": "අමුද්‍රව්‍ය / දැව",
+    "strokeCount": 7
+  },
+  "芸": {
+    "reading": "うえる",
+    "meaning": "කලාව / කුසලතාව",
+    "strokeCount": 7
+  },
+  "技": {
+    "reading": "わざ",
+    "meaning": "තාක්ෂණික කුසලතාව",
+    "strokeCount": 7
+  },
+  "骨": {
+    "reading": "ほね",
+    "meaning": "අස්ථිය",
+    "strokeCount": 10
+  },
+  "寺": {
+    "reading": "てら",
+    "meaning": "පන්සල",
+    "strokeCount": 6
+  },
+  "岩": {
+    "reading": "いわ",
+    "meaning": "පර්වතය / ගල් පර්වතය",
+    "strokeCount": 8
+  },
+  "区": {
+    "reading": "く",
+    "meaning": "ප්‍රදේශය / කොට්ඨාසය",
+    "strokeCount": 4
+  },
+  "坂": {
+    "reading": "さか",
+    "meaning": "බෑවුම",
+    "strokeCount": 7
+  },
+  "勇": {
+    "reading": "いさむ",
+    "meaning": "නිර්භීත",
+    "strokeCount": 9
+  },
+  "毒": {
+    "reading": "どく",
+    "meaning": "විෂ",
+    "strokeCount": 8
+  },
+  "浅": {
+    "reading": "あさい",
+    "meaning": "නොගැඹුරු",
+    "strokeCount": 9
+  },
+  "軍": {
+    "reading": "いくさ",
+    "meaning": "හමුදාව",
+    "strokeCount": 9
+  },
+  "仏": {
+    "reading": "ほとけ",
+    "meaning": "බුදුන් / බෞද්ධ",
+    "strokeCount": 4
+  },
+  "築": {
+    "reading": "きずく",
+    "meaning": "ගොඩනැගීම",
+    "strokeCount": 16
+  },
+  "門": {
+    "reading": "もん",
+    "meaning": "ගේට්ටුව",
+    "strokeCount": 8
+  },
+  "荷": {
+    "reading": "に",
+    "meaning": "බඩු / බර",
+    "strokeCount": 10
+  },
+  "府": {
+    "reading": "ふ",
+    "meaning": "පාලන කාර්යාලය / පළාත",
+    "strokeCount": 8
+  },
+  "浴": {
+    "reading": "あびる",
+    "meaning": "ස්නානය කිරීම",
+    "strokeCount": 10
+  },
+  "専": {
+    "reading": "もっぱら",
+    "meaning": "විශේෂිත / කැපවුණු",
+    "strokeCount": 9
+  },
+  "細": {
+    "reading": "ほそい",
+    "meaning": "සිහින් / සියුම්",
+    "strokeCount": 11
+  },
+  "鼻": {
+    "reading": "はな",
+    "meaning": "නාසය",
+    "strokeCount": 14
+  },
+  "兵": {
+    "reading": "つわもの",
+    "meaning": "සොල්දාදුවා",
+    "strokeCount": 7
+  },
+  "塩": {
+    "reading": "しお",
+    "meaning": "ලුණු",
+    "strokeCount": 13
+  },
+  "栄": {
+    "reading": "さかえる",
+    "meaning": "සමෘද්ධිය / ගෞරවය",
+    "strokeCount": 9
+  },
+  "干": {
+    "reading": "ほす",
+    "meaning": "වියළීම",
+    "strokeCount": 3
+  },
+  "底": {
+    "reading": "そこ",
+    "meaning": "පතුල",
+    "strokeCount": 8
+  },
+  "署": {
+    "reading": "しょ",
+    "meaning": "කාර්යාලය / අත්සන් කිරීම",
+    "strokeCount": 13
+  },
+  "恋": {
+    "reading": "こう",
+    "meaning": "ආදරය",
+    "strokeCount": 10
+  },
+  "訓": {
+    "reading": "おしえる",
+    "meaning": "උපදෙස් / පුහුණුව",
+    "strokeCount": 10
+  },
+  "祈": {
+    "reading": "いのる",
+    "meaning": "යාච්ඤා කිරීම",
+    "strokeCount": 8
+  },
+  "焼": {
+    "reading": "やく",
+    "meaning": "පිළිස්සීම / පුළුස්සා පිසීම",
+    "strokeCount": 12
+  },
+  "胸": {
+    "reading": "むね",
+    "meaning": "පපුව",
+    "strokeCount": 10
+  },
+  "脳": {
+    "reading": "のうずる",
+    "meaning": "මොළය",
+    "strokeCount": 11
+  },
+  "枚": {
+    "reading": "まい",
+    "meaning": "පැතලි දේ ගණන් කරන පදය",
+    "strokeCount": 8
+  },
+  "禁": {
+    "reading": "きん",
+    "meaning": "තහනම",
+    "strokeCount": 13
+  },
+  "喫": {
+    "reading": "のむ",
+    "meaning": "බීම / අනුභව කිරීම",
+    "strokeCount": 12
+  },
+  "減": {
+    "reading": "へる",
+    "meaning": "අඩු කිරීම",
+    "strokeCount": 12
+  },
+  "順": {
+    "reading": "じゅん",
+    "meaning": "පිළිවෙළ",
+    "strokeCount": 12
+  },
+  "布": {
+    "reading": "ぬの",
+    "meaning": "රෙදි",
+    "strokeCount": 5
+  },
+  "詞": {
+    "reading": "ことば",
+    "meaning": "වචන / ගී පද",
+    "strokeCount": 12
+  },
+  "歴": {
+    "reading": "れき",
+    "meaning": "ඉතිහාසය / ගත වූ කාලය",
+    "strokeCount": 14
+  },
+  "冊": {
+    "reading": "ふみ",
+    "meaning": "පොත් ගණන් කරන පදය",
+    "strokeCount": 5
+  },
+  "宇": {
+    "reading": "う",
+    "meaning": "අවකාශය / වහල",
+    "strokeCount": 6
+  },
+  "団": {
+    "reading": "かたまり",
+    "meaning": "කණ්ඩායම",
+    "strokeCount": 6
+  },
+  "暴": {
+    "reading": "あばく",
+    "meaning": "ප්‍රචණ්ඩ / හදිසි",
+    "strokeCount": 15
+  },
+  "混": {
+    "reading": "まじる",
+    "meaning": "මිශ්‍ර වීම",
+    "strokeCount": 11
+  },
+  "乱": {
+    "reading": "みだれる",
+    "meaning": "අවුල් වීම",
+    "strokeCount": 7
+  },
+  "改": {
+    "reading": "あらためる",
+    "meaning": "වෙනස් කිරීම / සංශෝධනය",
+    "strokeCount": 7
+  },
+  "絡": {
+    "reading": "からむ",
+    "meaning": "පැටලීම / සම්බන්ධ වීම",
+    "strokeCount": 12
+  },
+  "比": {
+    "reading": "くらべる",
+    "meaning": "සැසඳීම",
+    "strokeCount": 4
+  },
+  "被": {
+    "reading": "こうむる",
+    "meaning": "ආවරණය වීම / ලක් වීම",
+    "strokeCount": 10
+  },
+  "震": {
+    "reading": "ふるう",
+    "meaning": "කම්පනය වීම",
+    "strokeCount": 15
+  },
+  "械": {
+    "reading": "かせ",
+    "meaning": "යන්ත්‍ර උපකරණ",
+    "strokeCount": 11
+  },
+  "個": {
+    "reading": "こ",
+    "meaning": "තනි ඒකකය",
+    "strokeCount": 10
+  },
+  "圧": {
+    "reading": "おす",
+    "meaning": "පීඩනය",
+    "strokeCount": 5
+  },
+  "厚": {
+    "reading": "あつい",
+    "meaning": "ඝන / කාරුණික",
+    "strokeCount": 9
+  },
+  "防": {
+    "reading": "ふせぐ",
+    "meaning": "වැළැක්වීම / ආරක්ෂා කිරීම",
+    "strokeCount": 7
+  },
+  "史": {
+    "reading": "し",
+    "meaning": "ඉතිහාසය",
+    "strokeCount": 5
+  },
+  "委": {
+    "reading": "ゆだねる",
+    "meaning": "භාර දීම / කමිටුව",
+    "strokeCount": 8
+  },
+  "査": {
+    "reading": "さ",
+    "meaning": "පරීක්ෂා කිරීම",
+    "strokeCount": 9
+  },
+  "総": {
+    "reading": "すべて",
+    "meaning": "සමස්ත / මුළු",
+    "strokeCount": 14
+  },
+  "設": {
+    "reading": "もうける",
+    "meaning": "පිහිටුවීම / සැලසීම",
+    "strokeCount": 11
+  },
+  "省": {
+    "reading": "かえりみる",
+    "meaning": "අමාත්‍යාංශය / අඩු කිරීම",
+    "strokeCount": 9
+  },
+  "税": {
+    "reading": "ぜい",
+    "meaning": "බද්ද",
+    "strokeCount": 12
+  },
+  "各": {
+    "reading": "かく",
+    "meaning": "එක් එක්",
+    "strokeCount": 6
+  },
+  "勢": {
+    "reading": "いきおい",
+    "meaning": "බලය / ජවය",
+    "strokeCount": 13
+  },
+  "営": {
+    "reading": "いとなむ",
+    "meaning": "ව්‍යාපාරයක් පවත්වාගෙන යාම",
+    "strokeCount": 12
+  },
+  "領": {
+    "reading": "えり",
+    "meaning": "පාලන ප්‍රදේශය / භාර ගැනීම",
+    "strokeCount": 14
+  },
+  "副": {
+    "reading": "ふく",
+    "meaning": "උප / සහායක",
+    "strokeCount": 11
+  },
+  "域": {
+    "reading": "いき",
+    "meaning": "ප්‍රදේශය / පරාසය",
+    "strokeCount": 11
+  },
+  "停": {
+    "reading": "とめる",
+    "meaning": "නවත්වීම",
+    "strokeCount": 11
+  },
+  "革": {
+    "reading": "かわ",
+    "meaning": "සම් / ප්‍රතිසංස්කරණය",
+    "strokeCount": 9
+  },
+  "律": {
+    "reading": "りつ",
+    "meaning": "නීතිය / රිද්මය",
+    "strokeCount": 9
+  },
+  "準": {
+    "reading": "じゅんじる",
+    "meaning": "සම්මතය / සූදානම",
+    "strokeCount": 13
+  },
+  "則": {
+    "reading": "のっとる",
+    "meaning": "නීතිය / රීතිය",
+    "strokeCount": 9
+  },
+  "導": {
+    "reading": "みちびく",
+    "meaning": "මග පෙන්වීම",
+    "strokeCount": 15
+  },
+  "乳": {
+    "reading": "ちち",
+    "meaning": "කිරි / පියයුර",
+    "strokeCount": 8
+  },
+  "城": {
+    "reading": "しろ",
+    "meaning": "මාලිගාව / බලකොටුව",
+    "strokeCount": 9
+  },
+  "担": {
+    "reading": "かつぐ",
+    "meaning": "වගකීම දරීම / උසුලා ගැනීම",
+    "strokeCount": 8
+  },
+  "額": {
+    "reading": "ひたい",
+    "meaning": "මුදල් ප්‍රමාණය / නළල",
+    "strokeCount": 18
+  },
+  "輸": {
+    "reading": "ゆ",
+    "meaning": "ප්‍රවාහනය කිරීම",
+    "strokeCount": 16
+  },
+  "燃": {
+    "reading": "もえる",
+    "meaning": "දැවීම",
+    "strokeCount": 16
+  },
+  "祝": {
+    "reading": "いわう",
+    "meaning": "සුබ පැතීම / සැමරීම",
+    "strokeCount": 9
+  },
+  "届": {
+    "reading": "とどける",
+    "meaning": "භාර දීම / ළඟා වීම",
+    "strokeCount": 8
+  },
+  "肩": {
+    "reading": "かた",
+    "meaning": "උරහිස",
+    "strokeCount": 8
+  },
+  "腕": {
+    "reading": "うで",
+    "meaning": "බාහුව / හැකියාව",
+    "strokeCount": 12
+  },
+  "腰": {
+    "reading": "こし",
+    "meaning": "ඉණ",
+    "strokeCount": 13
+  },
+  "触": {
+    "reading": "ふれる",
+    "meaning": "ස්පර්ශ කිරීම",
+    "strokeCount": 13
+  },
+  "層": {
+    "reading": "そう",
+    "meaning": "ස්තරය / තට්ටුව",
+    "strokeCount": 14
+  },
+  "型": {
+    "reading": "かた",
+    "meaning": "හැඩය / ආකෘතිය",
+    "strokeCount": 9
+  },
+  "庁": {
+    "reading": "やくしょ",
+    "meaning": "රාජ්‍ය ආයතනය",
+    "strokeCount": 5
+  },
+  "管": {
+    "reading": "くだ",
+    "meaning": "නළය / පාලනය",
+    "strokeCount": 14
+  },
+  "象": {
+    "reading": "かたどる",
+    "meaning": "අලියා / රූපය",
+    "strokeCount": 12
+  },
+  "量": {
+    "reading": "はかる",
+    "meaning": "ප්‍රමාණය / මැනීම",
+    "strokeCount": 12
+  },
+  "境": {
+    "reading": "さかい",
+    "meaning": "සීමාව / පරිසරය",
+    "strokeCount": 14
+  },
+  "武": {
+    "reading": "たけ",
+    "meaning": "යුද / සටන්",
+    "strokeCount": 8
+  },
+  "述": {
+    "reading": "のべる",
+    "meaning": "ප්‍රකාශ කිරීම",
+    "strokeCount": 8
+  },
+  "販": {
+    "reading": "はん",
+    "meaning": "විකිණීම",
+    "strokeCount": 11
+  },
+  "含": {
+    "reading": "ふくむ",
+    "meaning": "අඩංගු වීම",
+    "strokeCount": 7
+  },
+  "況": {
+    "reading": "まして",
+    "meaning": "තත්ත්වය",
+    "strokeCount": 8
+  },
+  "補": {
+    "reading": "おぎなう",
+    "meaning": "පිරවීම / අතිරේක සැපයීම",
+    "strokeCount": 12
+  },
+  "効": {
+    "reading": "きく",
+    "meaning": "ප්‍රතිඵලය / ඵලදායීතාව",
+    "strokeCount": 8
+  },
+  "豊": {
+    "reading": "ゆたか",
+    "meaning": "බහුල / සරු",
+    "strokeCount": 13
+  },
+  "巻": {
+    "reading": "まく",
+    "meaning": "ඔතීම / වෙළුම",
+    "strokeCount": 9
+  },
+  "捜": {
+    "reading": "さがす",
+    "meaning": "සෙවීම",
+    "strokeCount": 10
+  },
+  "替": {
+    "reading": "かえる",
+    "meaning": "මාරු කිරීම",
+    "strokeCount": 12
+  },
+  "造": {
+    "reading": "つくる",
+    "meaning": "සාදීම / නිර්මාණය කිරීම",
+    "strokeCount": 10
+  },
+  "印": {
+    "reading": "しるし",
+    "meaning": "මුද්‍රාව / සලකුණ",
+    "strokeCount": 6
+  },
+  "復": {
+    "reading": "また",
+    "meaning": "නැවත පැමිණීම / යථා තත්ත්වය",
+    "strokeCount": 12
+  },
+  "筆": {
+    "reading": "ふで",
+    "meaning": "පින්සල / ලිවීමේ උපකරණය",
+    "strokeCount": 12
+  },
+  "貯": {
+    "reading": "ためる",
+    "meaning": "ඉතිරි කිරීම / ගබඩා කිරීම",
+    "strokeCount": 12
+  },
+  "刺": {
+    "reading": "さす",
+    "meaning": "ඇනීම",
+    "strokeCount": 8
+  },
+  "郵": {
+    "reading": "ゆう",
+    "meaning": "තැපෑල",
+    "strokeCount": 11
+  },
+  "針": {
+    "reading": "はり",
+    "meaning": "ඉඳිකටුව",
+    "strokeCount": 10
+  },
+  "菓": {
+    "reading": "か",
+    "meaning": "රසකැවිලි",
+    "strokeCount": 11
+  },
+  "河": {
+    "reading": "かわ",
+    "meaning": "ගංගාව",
+    "strokeCount": 8
+  },
+  "汗": {
+    "reading": "あせ",
+    "meaning": "දහඩිය",
+    "strokeCount": 6
+  },
+  "再": {
+    "reading": "ふたたび",
+    "meaning": "නැවත",
+    "strokeCount": 6
+  },
+  "接": {
+    "reading": "つぐ",
+    "meaning": "සම්බන්ධ කිරීම / පිළිගැනීම",
+    "strokeCount": 11
+  },
+  "占": {
+    "reading": "しめる",
+    "meaning": "අල්ලාගෙන සිටීම / පේන කීම",
+    "strokeCount": 5
+  },
+  "胃": {
+    "reading": "い",
+    "meaning": "ආමාශය",
+    "strokeCount": 9
+  },
+  "悩": {
+    "reading": "なやむ",
+    "meaning": "කරදර වීම / සිත් තැවුල",
+    "strokeCount": 10
+  },
+  "昇": {
+    "reading": "のぼる",
+    "meaning": "ඉහළ නැගීම",
+    "strokeCount": 8
+  },
+  "濃": {
+    "reading": "こい",
+    "meaning": "තද / සාන්ද්‍ර",
+    "strokeCount": 16
+  },
+  "極": {
+    "reading": "きわめる",
+    "meaning": "අන්තය / ඉතාම",
+    "strokeCount": 12
+  },
+  "逆": {
+    "reading": "さか",
+    "meaning": "ප්‍රතිවිරුද්ධ / ආපසු",
+    "strokeCount": 9
+  },
+  "巨": {
+    "reading": "きょ",
+    "meaning": "යෝධ / අති විශාල",
+    "strokeCount": 5
+  },
+  "庫": {
+    "reading": "くら",
+    "meaning": "ගබඩාව",
+    "strokeCount": 10
+  },
+  "児": {
+    "reading": "こ",
+    "meaning": "කුඩා දරුවා",
+    "strokeCount": 7
+  },
+  "凍": {
+    "reading": "こおる",
+    "meaning": "කැටි වීම",
+    "strokeCount": 10
+  },
+  "幼": {
+    "reading": "おさない",
+    "meaning": "ළමා / කුඩා",
+    "strokeCount": 5
+  },
+  "清": {
+    "reading": "きよい",
+    "meaning": "පිරිසිදු",
+    "strokeCount": 11
+  },
+  "録": {
+    "reading": "しるす",
+    "meaning": "වාර්තා කිරීම",
+    "strokeCount": 16
+  },
+  "券": {
+    "reading": "けん",
+    "meaning": "ටිකට් පත",
+    "strokeCount": 8
+  },
+  "移": {
+    "reading": "うつる",
+    "meaning": "මාරු වීම / ගෙන යාම",
+    "strokeCount": 11
+  },
+  "並": {
+    "reading": "なみ",
+    "meaning": "පෙළ ගැසීම / සාමාන්‍ය",
+    "strokeCount": 8
+  },
+  "乾": {
+    "reading": "かわく",
+    "meaning": "වියළි",
+    "strokeCount": 11
+  },
+  "欧": {
+    "reading": "うたう",
+    "meaning": "යුරෝපය",
+    "strokeCount": 8
+  },
+  "臣": {
+    "reading": "しん",
+    "meaning": "ඇමති / රාජ සේවකයා",
+    "strokeCount": 7
+  },
+  "略": {
+    "reading": "ほぼ",
+    "meaning": "සංක්ෂේපය / සැලැස්ම",
+    "strokeCount": 11
+  },
+  "航": {
+    "reading": "こう",
+    "meaning": "නැව් හෝ ගුවන් ගමන",
+    "strokeCount": 10
+  },
+  "板": {
+    "reading": "いた",
+    "meaning": "ලෑල්ල / පුවරුව",
+    "strokeCount": 8
+  },
+  "詰": {
+    "reading": "つめる",
+    "meaning": "පිරවීම / තද වීම",
+    "strokeCount": 13
+  },
+  "照": {
+    "reading": "てる",
+    "meaning": "බැබළීම / ආලෝකය දැමීම",
+    "strokeCount": 13
+  },
+  "快": {
+    "reading": "こころよい",
+    "meaning": "සතුටුදායක / සුවපහසු",
+    "strokeCount": 7
+  },
+  "版": {
+    "reading": "はん",
+    "meaning": "මුද්‍රණ සංස්කරණය",
+    "strokeCount": 8
+  },
+  "預": {
+    "reading": "あずける",
+    "meaning": "භාර දී තැබීම",
+    "strokeCount": 13
+  },
+  "延": {
+    "reading": "のびる",
+    "meaning": "දිගු කිරීම / කල් දැමීම",
+    "strokeCount": 8
+  },
+  "翌": {
+    "reading": "よく",
+    "meaning": "ඊළඟ",
+    "strokeCount": 11
+  },
+  "符": {
+    "reading": "ふ",
+    "meaning": "සංකේතය / සලකුණ",
+    "strokeCount": 11
+  },
+  "編": {
+    "reading": "あむ",
+    "meaning": "ගෙතීම / සංස්කරණය කිරීම",
+    "strokeCount": 15
+  },
+  "普": {
+    "reading": "あまねく",
+    "meaning": "පොදු / සාමාන්‍ය",
+    "strokeCount": 12
+  },
+  "掃": {
+    "reading": "はく",
+    "meaning": "අතුගෑම",
+    "strokeCount": 11
+  },
+  "泥": {
+    "reading": "どろ",
+    "meaning": "මඩ",
+    "strokeCount": 8
+  },
+  "棒": {
+    "reading": "ぼう",
+    "meaning": "පොල්ල",
+    "strokeCount": 12
+  },
+  "孫": {
+    "reading": "まご",
+    "meaning": "මුණුබුරා / මිණිබිරිය",
+    "strokeCount": 10
+  },
+  "帯": {
+    "reading": "おびる",
+    "meaning": "පටිය / කලාපය",
+    "strokeCount": 10
+  },
+  "粉": {
+    "reading": "デシメートル",
+    "meaning": "කුඩු / පිටි",
+    "strokeCount": 10
+  },
+  "菜": {
+    "reading": "な",
+    "meaning": "එළවළු",
+    "strokeCount": 11
+  },
+  "貨": {
+    "reading": "たから",
+    "meaning": "වෙළඳ භාණ්ඩ / මුදල්",
+    "strokeCount": 11
+  },
+  "陸": {
+    "reading": "おか",
+    "meaning": "ගොඩබිම",
+    "strokeCount": 11
+  },
+  "均": {
+    "reading": "ならす",
+    "meaning": "සමාන / සමබර",
+    "strokeCount": 7
+  },
+  "採": {
+    "reading": "とる",
+    "meaning": "තෝරා ගැනීම / නෙළීම",
+    "strokeCount": 11
+  },
+  "永": {
+    "reading": "ながい",
+    "meaning": "සදාකාලික",
+    "strokeCount": 5
+  },
+  "液": {
+    "reading": "えき",
+    "meaning": "දියර",
+    "strokeCount": 11
+  },
+  "績": {
+    "reading": "せき",
+    "meaning": "ප්‍රතිඵල / කාර්ය සාධනය",
+    "strokeCount": 17
+  },
+  "複": {
+    "reading": "ふく",
+    "meaning": "බහු / දෙගුණ",
+    "strokeCount": 14
+  },
+  "党": {
+    "reading": "なかま",
+    "meaning": "දේශපාලන පක්ෂය",
+    "strokeCount": 10
+  },
+  "卵": {
+    "reading": "たまご",
+    "meaning": "බිත්තරය",
+    "strokeCount": 7
+  },
+  "捨": {
+    "reading": "すてる",
+    "meaning": "අත්හැරීම / ඉවත දැමීම",
+    "strokeCount": 11
+  },
+  "汚": {
+    "reading": "けがす",
+    "meaning": "අපිරිසිදු",
+    "strokeCount": 6
+  },
+  "机": {
+    "reading": "つくえ",
+    "meaning": "මේසය",
+    "strokeCount": 6
+  },
+  "簡": {
+    "reading": "えらぶ",
+    "meaning": "සරල",
+    "strokeCount": 18
+  },
+  "誌": {
+    "reading": "し",
+    "meaning": "සඟරාව / ලිඛිත වාර්තාව",
+    "strokeCount": 14
+  },
+  "宝": {
+    "reading": "たから",
+    "meaning": "නිධානය / වටිනා වස්තුව",
+    "strokeCount": 8
+  },
+  "尊": {
+    "reading": "たっとい",
+    "meaning": "උතුම් / ගෞරවනීය",
+    "strokeCount": 12
+  },
+  "敬": {
+    "reading": "うやまう",
+    "meaning": "ගෞරව කිරීම",
+    "strokeCount": 12
+  },
+  "灰": {
+    "reading": "はい",
+    "meaning": "අළු",
+    "strokeCount": 6
+  },
+  "砂": {
+    "reading": "すな",
+    "meaning": "වැලි",
+    "strokeCount": 9
+  },
+  "著": {
+    "reading": "あらわす",
+    "meaning": "කැපී පෙනෙන / ලිවීම",
+    "strokeCount": 11
+  },
+  "蒸": {
+    "reading": "むす",
+    "meaning": "වාෂ්ප වීම / වාෂ්පයෙන් පිසීම",
+    "strokeCount": 13
+  },
+  "蔵": {
+    "reading": "くら",
+    "meaning": "ගබඩා කිරීම / ගබඩාව",
+    "strokeCount": 15
+  },
+  "装": {
+    "reading": "よそおう",
+    "meaning": "ඇඳීම / සැරසීම",
+    "strokeCount": 12
+  },
+  "裏": {
+    "reading": "うら",
+    "meaning": "පිටුපස / ඇතුළු පැත්ත",
+    "strokeCount": 13
+  },
+  "諸": {
+    "reading": "もろ",
+    "meaning": "විවිධ / බොහෝ",
+    "strokeCount": 15
+  },
+  "臓": {
+    "reading": "はらわた",
+    "meaning": "අභ්‍යන්තර ඉන්ද්‍රිය",
+    "strokeCount": 19
+  },
+  "純": {
+    "reading": "じゅん",
+    "meaning": "පිරිසිදු / මිශ්‍ර නොවූ",
+    "strokeCount": 10
+  },
+  "紅": {
+    "reading": "べに",
+    "meaning": "තද රතු",
+    "strokeCount": 9
+  },
+  "拝": {
+    "reading": "おがむ",
+    "meaning": "නමස්කාර කිරීම",
+    "strokeCount": 8
+  },
+  "劇": {
+    "reading": "げき",
+    "meaning": "නාට්‍යය / තදබල",
+    "strokeCount": 15
+  },
+  "承": {
+    "reading": "うけたまわる",
+    "meaning": "පිළිගැනීම / භාර ගැනීම",
+    "strokeCount": 8
+  },
+  "損": {
+    "reading": "そこなう",
+    "meaning": "අලාභය / හානිය",
+    "strokeCount": 13
+  },
+  "枝": {
+    "reading": "えだ",
+    "meaning": "අත්ත",
+    "strokeCount": 8
+  },
+  "測": {
+    "reading": "はかる",
+    "meaning": "මැනීම",
+    "strokeCount": 12
+  },
+  "講": {
+    "reading": "こう",
+    "meaning": "දේශනය / ඉගැන්වීම",
+    "strokeCount": 17
+  },
+  "紹": {
+    "reading": "しょう",
+    "meaning": "හඳුන්වා දීම / සම්බන්ධ කිරීම",
+    "strokeCount": 11
+  },
+  "介": {
+    "reading": "かい",
+    "meaning": "අතරමැද සිටීම / මැදිහත් වීම",
+    "strokeCount": 4
+  },
+  "湖": {
+    "reading": "みずうみ",
+    "meaning": "විල",
+    "strokeCount": 12
+  },
+  "銅": {
+    "reading": "あかがね",
+    "meaning": "තඹ",
+    "strokeCount": 14
+  },
+  "油": {
+    "reading": "あぶら",
+    "meaning": "තෙල්",
+    "strokeCount": 8
+  },
+  "旧": {
+    "reading": "ふるい",
+    "meaning": "පැරණි",
+    "strokeCount": 5
+  },
+  "姓": {
+    "reading": "せい",
+    "meaning": "වාසගම",
+    "strokeCount": 8
+  },
+  "貿": {
+    "reading": "ぼう",
+    "meaning": "වෙළඳාම",
+    "strokeCount": 12
+  },
+  "将": {
+    "reading": "まさに",
+    "meaning": "නායකයා / අනාගතය",
+    "strokeCount": 10
+  },
+  "伸": {
+    "reading": "のびる",
+    "meaning": "දිගු වීම / දිග හැරීම",
+    "strokeCount": 7
+  },
+  "幅": {
+    "reading": "はば",
+    "meaning": "පළල",
+    "strokeCount": 12
+  },
+  "甘": {
+    "reading": "あまい",
+    "meaning": "මිහිරි",
+    "strokeCount": 5
+  },
+  "換": {
+    "reading": "かえる",
+    "meaning": "හුවමාරු කිරීම",
+    "strokeCount": 12
+  },
+  "療": {
+    "reading": "りょう",
+    "meaning": "ප්‍රතිකාරය",
+    "strokeCount": 17
+  },
+  "般": {
+    "reading": "はん",
+    "meaning": "සාමාන්‍ය / වර්ගය",
+    "strokeCount": 10
+  },
+  "依": {
+    "reading": "よる",
+    "meaning": "රඳා පැවතීම",
+    "strokeCount": 8
+  },
+  "漁": {
+    "reading": "あさる",
+    "meaning": "මසුන් ඇල්ලීම",
+    "strokeCount": 14
+  },
+  "募": {
+    "reading": "つのる",
+    "meaning": "බඳවා ගැනීම / රැස් කිරීම",
+    "strokeCount": 12
+  },
+  "患": {
+    "reading": "わずらう",
+    "meaning": "රෝගයෙන් පෙළීම / කරදරය",
+    "strokeCount": 11
+  },
+  "湾": {
+    "reading": "いりえ",
+    "meaning": "බොක්ක",
+    "strokeCount": 12
+  },
+  "爆": {
+    "reading": "はぜる",
+    "meaning": "පිපිරීම",
+    "strokeCount": 19
+  },
+  "跡": {
+    "reading": "あと",
+    "meaning": "පා සලකුණ / ඉතිරි සලකුණ",
+    "strokeCount": 13
+  },
+  "香": {
+    "reading": "か",
+    "meaning": "සුවඳ",
+    "strokeCount": 9
+  },
+  "兆": {
+    "reading": "きざす",
+    "meaning": "ලකුණ / ට්‍රිලියනය",
+    "strokeCount": 6
+  },
+  "齢": {
+    "reading": "よわい",
+    "meaning": "වයස",
+    "strokeCount": 17
+  },
+  "刊": {
+    "reading": "かん",
+    "meaning": "ප්‍රකාශයට පත් කිරීම",
+    "strokeCount": 5
+  },
+  "傾": {
+    "reading": "かたむく",
+    "meaning": "ඇල වීම / නැඹුරු වීම",
+    "strokeCount": 13
+  },
+  "奥": {
+    "reading": "おく",
+    "meaning": "ඇතුළත / ගැඹුර",
+    "strokeCount": 12
+  },
+  "贈": {
+    "reading": "おくる",
+    "meaning": "තෑගි දීම",
+    "strokeCount": 18
+  },
+  "超": {
+    "reading": "こえる",
+    "meaning": "ඉක්මවා යාම",
+    "strokeCount": 12
+  },
+  "雇": {
+    "reading": "やとう",
+    "meaning": "රැකියාවට බඳවා ගැනීම",
+    "strokeCount": 12
+  },
+  "片": {
+    "reading": "かた-",
+    "meaning": "එක් පැත්තක් / කැබැල්ල",
+    "strokeCount": 4
+  },
+  "群": {
+    "reading": "むれる",
+    "meaning": "සමූහය / රංචුව",
+    "strokeCount": 13
+  },
+  "埋": {
+    "reading": "うめる",
+    "meaning": "වළලා දැමීම",
+    "strokeCount": 10
+  },
+  "駐": {
+    "reading": "ちゅう",
+    "meaning": "වාහනය නවතා තැබීම / රැඳී සිටීම",
+    "strokeCount": 15
+  },
+  "柱": {
+    "reading": "はしら",
+    "meaning": "කුළුණ",
+    "strokeCount": 9
+  },
+  "鋭": {
+    "reading": "するどい",
+    "meaning": "තියුණු",
+    "strokeCount": 15
+  },
+  "殿": {
+    "reading": "との",
+    "meaning": "මාලිගාව / ගෞරව නාමය",
+    "strokeCount": 13
+  },
+  "薄": {
+    "reading": "うすい",
+    "meaning": "තුනී / ලා පැහැති",
+    "strokeCount": 16
+  },
+  "伺": {
+    "reading": "うかがう",
+    "meaning": "විමසීම / ගෞරවයෙන් යාම",
+    "strokeCount": 7
+  },
+  "炭": {
+    "reading": "すみ",
+    "meaning": "අඟුරු",
+    "strokeCount": 9
+  },
+  "包": {
+    "reading": "つつむ",
+    "meaning": "ඔතීම / පැකේජය",
+    "strokeCount": 5
+  },
+  "衣": {
+    "reading": "ころも",
+    "meaning": "ඇඳුම",
+    "strokeCount": 6
+  },
+  "鉱": {
+    "reading": "あらがね",
+    "meaning": "ඛනිජය / ලෝපස්",
+    "strokeCount": 13
+  },
+  "双": {
+    "reading": "ふた",
+    "meaning": "යුගලය",
+    "strokeCount": 4
+  },
+  "床": {
+    "reading": "とこ",
+    "meaning": "බිම / ඇඳ",
+    "strokeCount": 7
+  },
+  "掘": {
+    "reading": "ほる",
+    "meaning": "හෑරීම",
+    "strokeCount": 11
+  },
+  "泊": {
+    "reading": "とまる",
+    "meaning": "රාත්‍රිය නවාතැන් ගැනීම",
+    "strokeCount": 8
+  },
+  "荒": {
+    "reading": "あらい",
+    "meaning": "රළු / පාළු",
+    "strokeCount": 9
+  },
+  "袋": {
+    "reading": "ふくろ",
+    "meaning": "මල්ල",
+    "strokeCount": 11
+  },
+  "珍": {
+    "reading": "めずらしい",
+    "meaning": "දුර්ලභ / අගනා",
+    "strokeCount": 9
+  },
+  "籍": {
+    "reading": "せき",
+    "meaning": "ලේඛනගත සාමාජිකත්වය / ලේඛනය",
+    "strokeCount": 20
+  },
+  "刷": {
+    "reading": "する",
+    "meaning": "මුද්‍රණය කිරීම",
+    "strokeCount": 8
+  },
+  "封": {
+    "reading": "ふう",
+    "meaning": "මුද්‍රා තැබීම",
+    "strokeCount": 9
+  },
+  "筒": {
+    "reading": "つつ",
+    "meaning": "නළය / සිලින්ඩරය",
+    "strokeCount": 12
+  },
+  "柔": {
+    "reading": "やわらか",
+    "meaning": "මෘදු / නම්‍යශීලී",
+    "strokeCount": 9
+  },
+  "沈": {
+    "reading": "しずむ",
+    "meaning": "ගිලීම",
+    "strokeCount": 7
+  },
+  "辛": {
+    "reading": "からい",
+    "meaning": "සැර / දුෂ්කර",
+    "strokeCount": 7
+  },
+  "匹": {
+    "reading": "ひき",
+    "meaning": "සතුන් ගණන් කරන පදය",
+    "strokeCount": 4
+  },
+  "叫": {
+    "reading": "さけぶ",
+    "meaning": "කෑගැසීම",
+    "strokeCount": 6
+  },
+  "涙": {
+    "reading": "なみだ",
+    "meaning": "කඳුළු",
+    "strokeCount": 10
+  },
+  "缶": {
+    "reading": "かま",
+    "meaning": "ටින් එක",
+    "strokeCount": 6
+  },
+  "粒": {
+    "reading": "つぶ",
+    "meaning": "කුඩා ඇටය / අංශුව",
+    "strokeCount": 11
+  },
+  "塔": {
+    "reading": "とう",
+    "meaning": "කුළුණ / ස්තූපය",
+    "strokeCount": 12
+  },
+  "肌": {
+    "reading": "はだ",
+    "meaning": "සම",
+    "strokeCount": 6
+  },
+  "舟": {
+    "reading": "ふね",
+    "meaning": "ඔරුව",
+    "strokeCount": 6
+  },
+  "曇": {
+    "reading": "くもる",
+    "meaning": "වලාකුළින් වැසීම",
+    "strokeCount": 16
+  },
+  "磨": {
+    "reading": "みがく",
+    "meaning": "ඔප දැමීම / දියුණු කිරීම",
+    "strokeCount": 16
+  },
+  "湿": {
+    "reading": "しめる",
+    "meaning": "තෙත්",
+    "strokeCount": 12
+  },
+  "硬": {
+    "reading": "かたい",
+    "meaning": "තද / දෘඪ",
+    "strokeCount": 12
+  },
+  "鈍": {
+    "reading": "にぶい",
+    "meaning": "මොට / මන්දගාමී",
+    "strokeCount": 12
+  },
+  "涼": {
+    "reading": "すずしい",
+    "meaning": "සිසිල්",
+    "strokeCount": 11
+  },
+  "零": {
+    "reading": "ぜろ",
+    "meaning": "බිංදුව",
+    "strokeCount": 13
+  },
+  "綿": {
+    "reading": "わた",
+    "meaning": "කපු",
+    "strokeCount": 14
+  },
+  "帽": {
+    "reading": "ずきん",
+    "meaning": "තොප්පිය",
+    "strokeCount": 12
+  },
+  "憎": {
+    "reading": "にくむ",
+    "meaning": "වෛර කිරීම",
+    "strokeCount": 14
+  },
+  "滴": {
+    "reading": "しずく",
+    "meaning": "බිංදුව / වැටෙන බිංදු",
+    "strokeCount": 14
+  },
+  "畳": {
+    "reading": "たたむ",
+    "meaning": "තතමි පැදුර / නැවීම",
+    "strokeCount": 12
+  },
+  "畜": {
+    "reading": "ちく",
+    "meaning": "පශු සම්පත් / ඇති කිරීම",
+    "strokeCount": 10
+  },
+  "溶": {
+    "reading": "とける",
+    "meaning": "දිය වීම",
+    "strokeCount": 13
+  },
+  "踊": {
+    "reading": "おどる",
+    "meaning": "නැටීම",
+    "strokeCount": 14
+  },
+  "賢": {
+    "reading": "かしこい",
+    "meaning": "බුද්ධිමත්",
+    "strokeCount": 16
+  },
+  "灯": {
+    "reading": "ひ",
+    "meaning": "පහන / ආලෝකය",
+    "strokeCount": 6
+  },
+  "咲": {
+    "reading": "さく",
+    "meaning": "මල් පිපීම",
+    "strokeCount": 9
+  },
+  "塗": {
+    "reading": "ぬる",
+    "meaning": "ආලේප කිරීම / තීන්ත ගෑම",
+    "strokeCount": 13
+  },
+  "召": {
+    "reading": "めす",
+    "meaning": "කැඳවීම",
+    "strokeCount": 5
+  },
+  "挟": {
+    "reading": "はさむ",
+    "meaning": "මැදට දමා අල්ලා ගැනීම",
+    "strokeCount": 9
+  },
+  "枯": {
+    "reading": "かれる",
+    "meaning": "වියළී මැලවීම",
+    "strokeCount": 9
+  },
+  "沸": {
+    "reading": "わく",
+    "meaning": "උතුරනවා",
+    "strokeCount": 8
+  },
+  "濯": {
+    "reading": "すすぐ",
+    "meaning": "සේදීම",
+    "strokeCount": 17
+  },
+  "燥": {
+    "reading": "はしゃぐ",
+    "meaning": "වියළීම",
+    "strokeCount": 17
+  },
+  "瓶": {
+    "reading": "かめ",
+    "meaning": "බෝතලය",
+    "strokeCount": 11
+  },
+  "耕": {
+    "reading": "たがやす",
+    "meaning": "වගා කිරීමට පස සකස් කිරීම",
+    "strokeCount": 10
+  },
+  "肯": {
+    "reading": "がえんじる",
+    "meaning": "එකඟ වීම",
+    "strokeCount": 8
+  },
+  "脂": {
+    "reading": "あぶら",
+    "meaning": "මේදය",
+    "strokeCount": 10
+  },
+  "膚": {
+    "reading": "はだ",
+    "meaning": "සම / මතුපිට",
+    "strokeCount": 15
+  },
+  "軒": {
+    "reading": "のき",
+    "meaning": "ගොඩනැගිලි ගණන් කරන පදය / වහල අග",
+    "strokeCount": 10
+  },
+  "軟": {
+    "reading": "やわらか",
+    "meaning": "මෘදු / නම්‍යශීලී",
+    "strokeCount": 11
+  },
+  "郊": {
+    "reading": "こう",
+    "meaning": "නගරයෙන් පිටත ප්‍රදේශය",
+    "strokeCount": 9
+  },
+  "隅": {
+    "reading": "すみ",
+    "meaning": "කෙළවර",
+    "strokeCount": 12
+  },
+  "隻": {
+    "reading": "せき",
+    "meaning": "නැව් ගණන් කරන පදය",
+    "strokeCount": 10
+  },
+  "今": {
+    "reading": "いま",
+    "meaning": "දැන්",
+    "strokeCount": 4
+  },
+  "氏": {
+    "reading": "し",
+    "meaning": "වාසගම",
+    "strokeCount": 4
+  },
+  "困": {
+    "reading": "こまる",
+    "meaning": "අපහසුතාවට පත් වීම",
+    "strokeCount": 7
+  },
+  "左": {
+    "reading": "ひだり",
+    "meaning": "වම",
+    "strokeCount": 5
+  },
+  "作": {
+    "reading": "つくる",
+    "meaning": "සාදනවා / නිර්මාණය",
+    "strokeCount": 7
+  },
+  "三": {
+    "reading": "さん",
+    "meaning": "තුන",
+    "strokeCount": 3
+  },
+  "山": {
+    "reading": "やま",
+    "meaning": "කන්ද",
+    "strokeCount": 3
+  },
+  "子": {
+    "reading": "こ",
+    "meaning": "දරුවා",
+    "strokeCount": 3
+  },
+  "仕": {
+    "reading": "つかえる",
+    "meaning": "වැඩ කිරීම / සේවය",
+    "strokeCount": 5
+  },
+  "四": {
+    "reading": "よ",
+    "meaning": "හතර",
+    "strokeCount": 5
+  },
+  "市": {
+    "reading": "いち",
+    "meaning": "නගරය / වෙළඳපොළ",
+    "strokeCount": 5
+  },
+  "私": {
+    "reading": "わたくし",
+    "meaning": "මම / පෞද්ගලික",
+    "strokeCount": 7
+  },
+  "使": {
+    "reading": "つかう",
+    "meaning": "භාවිත කිරීම",
+    "strokeCount": 8
+  },
+  "始": {
+    "reading": "はじめる",
+    "meaning": "ආරම්භ කිරීම",
+    "strokeCount": 8
+  },
+  "姉": {
+    "reading": "あね",
+    "meaning": "වැඩිමහල් සහෝදරිය",
+    "strokeCount": 8
+  },
+  "思": {
+    "reading": "おもう",
+    "meaning": "සිතීම",
+    "strokeCount": 9
+  },
+  "紙": {
+    "reading": "かみ",
+    "meaning": "කඩදාසිය",
+    "strokeCount": 10
+  },
+  "字": {
+    "reading": "あざ",
+    "meaning": "අක්ෂරය",
+    "strokeCount": 6
+  },
+  "次": {
+    "reading": "つぐ",
+    "meaning": "ඊළඟ",
+    "strokeCount": 6
+  },
+  "耳": {
+    "reading": "みみ",
+    "meaning": "කණ",
+    "strokeCount": 6
+  },
+  "自": {
+    "reading": "じぶん",
+    "meaning": "තමා",
+    "strokeCount": 6
+  },
+  "事": {
+    "reading": "こと",
+    "meaning": "දෙය / සිද්ධිය",
+    "strokeCount": 8
+  },
+  "持": {
+    "reading": "もつ",
+    "meaning": "අල්ලා ගැනීම / සතුව තිබීම",
+    "strokeCount": 9
+  },
+  "時": {
+    "reading": "とき",
+    "meaning": "කාලය / වේලාව",
+    "strokeCount": 10
+  },
+  "七": {
+    "reading": "なな",
+    "meaning": "හත",
+    "strokeCount": 2
+  },
+  "室": {
+    "reading": "むろ",
+    "meaning": "කාමරය",
+    "strokeCount": 9
+  },
+  "質": {
+    "reading": "たち",
+    "meaning": "ගුණය / ප්‍රශ්න කිරීම",
+    "strokeCount": 15
+  },
+  "社": {
+    "reading": "やしろ",
+    "meaning": "සමාජය / සමාගම",
+    "strokeCount": 7
+  },
+  "誓": {
+    "reading": "ちかう",
+    "meaning": "දිවුරුම් දීම",
+    "strokeCount": 14
+  },
+  "請": {
+    "reading": "こう",
+    "meaning": "ඉල්ලීම / ඉල්ලා සිටීම",
+    "strokeCount": 15
+  },
+  "識": {
+    "reading": "しる",
+    "meaning": "හඳුනාගැනීම / දැනුම",
+    "strokeCount": 19
+  },
+  "誤": {
+    "reading": "あやまる",
+    "meaning": "වැරදීම / දෝෂය",
+    "strokeCount": 14
+  },
+  "夢": {
+    "reading": "ゆめ",
+    "meaning": "සිහිනය",
+    "strokeCount": 13
+  },
+  "木": {
+    "reading": "き",
+    "meaning": "ගස / දැව",
+    "strokeCount": 4
+  },
+  "日": {
+    "reading": "ひ・にち",
+    "meaning": "හිරු / දවස",
+    "strokeCount": 4
+  },
+  "月": {
+    "reading": "つき・げつ",
+    "meaning": "හඳ / මාසය",
+    "strokeCount": 4
+  },
+  "水": {
+    "reading": "みず",
+    "meaning": "වතුර",
+    "strokeCount": 4
+  },
+  "火": {
+    "reading": "ひ",
+    "meaning": "ගින්න",
+    "strokeCount": 4
+  },
+  "土": {
+    "reading": "つち",
+    "meaning": "පස / බිම",
+    "strokeCount": 3
+  },
+  "金": {
+    "reading": "かね・きん",
+    "meaning": "මුදල් / ලෝහ",
+    "strokeCount": 8
+  },
+  "人": {
+    "reading": "ひと",
+    "meaning": "මිනිසා",
+    "strokeCount": 2
+  },
+  "亻": {
+    "reading": "にんべん",
+    "meaning": "මිනිසාට සම්බන්ධ කොටස",
+    "strokeCount": 2
+  },
+  "女": {
+    "reading": "おんな",
+    "meaning": "කාන්තාව",
+    "strokeCount": 3
+  },
+  "男": {
+    "reading": "おとこ",
+    "meaning": "පුරුෂයා",
+    "strokeCount": 7
+  },
+  "心": {
+    "reading": "こころ",
+    "meaning": "හදවත / සිත",
+    "strokeCount": 4
+  },
+  "忄": {
+    "reading": "りっしんべん",
+    "meaning": "සිතට සම්බන්ධ කොටස",
+    "strokeCount": 3
+  },
+  "手": {
+    "reading": "て",
+    "meaning": "අත",
+    "strokeCount": 4
+  },
+  "扌": {
+    "reading": "てへん",
+    "meaning": "අතට සම්බන්ධ කොටස",
+    "strokeCount": 3
+  },
+  "口": {
+    "reading": "くち",
+    "meaning": "කට",
+    "strokeCount": 3
+  },
+  "言": {
+    "reading": "こと・げん",
+    "meaning": "වචනය / කීම",
+    "strokeCount": 7
+  },
+  "青": {
+    "reading": "あお",
+    "meaning": "නිල් / කොළ පැහැය",
+    "strokeCount": 8
+  },
+  "折": {
+    "reading": "おる",
+    "meaning": "කැඩීම / නැමීම",
+    "strokeCount": 7
+  },
+  "白": {
+    "reading": "しろ",
+    "meaning": "සුදු",
+    "strokeCount": 5
+  },
+  "目": {
+    "reading": "め",
+    "meaning": "ඇස",
+    "strokeCount": 5
+  },
+  "田": {
+    "reading": "た",
+    "meaning": "කුඹුර",
+    "strokeCount": 5
+  },
+  "力": {
+    "reading": "ちから",
+    "meaning": "බලය",
+    "strokeCount": 2
+  },
+  "車": {
+    "reading": "くるま",
+    "meaning": "වාහනය",
+    "strokeCount": 7
+  },
+  "雨": {
+    "reading": "あめ",
+    "meaning": "වැස්ස",
+    "strokeCount": 8
+  },
+  "石": {
+    "reading": "いし",
+    "meaning": "ගල",
+    "strokeCount": 5
+  },
+  "鳥": {
+    "reading": "とり",
+    "meaning": "කුරුල්ලා",
+    "strokeCount": 11
+  },
+  "魚": {
+    "reading": "さかな",
+    "meaning": "මාළුවා",
+    "strokeCount": 11
+  },
+  "羊": {
+    "reading": "ひつじ",
+    "meaning": "බැටළුවා",
+    "strokeCount": 6
+  },
+  "馬": {
+    "reading": "うま",
+    "meaning": "අශ්වයා",
+    "strokeCount": 10
+  },
+  "米": {
+    "reading": "こめ",
+    "meaning": "සහල්",
+    "strokeCount": 6
+  },
+  "禾": {
+    "reading": "のぎ",
+    "meaning": "ධාන්‍ය ශාක කොටස",
+    "strokeCount": 5
+  },
+  "氵": {
+    "reading": "さんずい",
+    "meaning": "ජලයට සම්බන්ධ කොටස",
+    "strokeCount": 3
+  },
+  "冫": {
+    "reading": "にすい",
+    "meaning": "අයිස්වලට සම්බන්ධ කොටස",
+    "strokeCount": 2
+  },
+  "灬": {
+    "reading": "れっか",
+    "meaning": "ගින්නට සම්බන්ධ කොටස",
+    "strokeCount": 4
+  },
+  "艹": {
+    "reading": "くさかんむり",
+    "meaning": "ශාක / තණකොළ කොටස",
+    "strokeCount": 3
+  },
+  "宀": {
+    "reading": "うかんむり",
+    "meaning": "වහල වැනි කොටස",
+    "strokeCount": 3
+  },
+  "广": {
+    "reading": "まだれ",
+    "meaning": "ගොඩනැගිලි වැනි කොටස",
+    "strokeCount": 3
+  },
+  "疒": {
+    "reading": "やまいだれ",
+    "meaning": "රෝගයට සම්බන්ධ කොටස",
+    "strokeCount": 5
+  },
+  "衤": {
+    "reading": "ころもへん",
+    "meaning": "ඇඳුමට සම්බන්ධ කොටස",
+    "strokeCount": 5
+  },
+  "礻": {
+    "reading": "しめすへん",
+    "meaning": "පූජා / ආගම සම්බන්ධ කොටස",
+    "strokeCount": 4
+  },
+  "⻌": {
+    "reading": "しんにょう",
+    "meaning": "ගමනට සම්බන්ධ කොටස"
+  },
+  "彳": {
+    "reading": "ぎょうにんべん",
+    "meaning": "ගමන් කිරීමේ කොටස",
+    "strokeCount": 3
+  },
+  "刂": {
+    "reading": "りっとう",
+    "meaning": "තලය / කැපීමේ කොටස",
+    "strokeCount": 2
+  },
+  "刀": {
+    "reading": "かたな",
+    "meaning": "කඩුව / තලය",
+    "strokeCount": 2
+  },
+  "寸": {
+    "reading": "すん",
+    "meaning": "දිග මිනුම් ඒකකයක්",
+    "strokeCount": 3
+  },
+  "大": {
+    "reading": "おおきい",
+    "meaning": "ලොකු",
+    "strokeCount": 3
+  },
+  "小": {
+    "reading": "ちいさい",
+    "meaning": "කුඩා",
+    "strokeCount": 3
+  },
+  "一": {
+    "reading": "いち",
+    "meaning": "එක",
+    "strokeCount": 1
+  },
+  "二": {
+    "reading": "に",
+    "meaning": "දෙක",
+    "strokeCount": 2
+  },
+  "十": {
+    "reading": "じゅう",
+    "meaning": "දහය",
+    "strokeCount": 2
+  },
+  "八": {
+    "reading": "はち",
+    "meaning": "අට",
+    "strokeCount": 2
+  },
+  "立": {
+    "reading": "たつ",
+    "meaning": "සිටගැනීම",
+    "strokeCount": 5
+  },
+  "止": {
+    "reading": "とまる",
+    "meaning": "නැවතීම",
+    "strokeCount": 4
+  },
+  "足": {
+    "reading": "あし",
+    "meaning": "පාදය",
+    "strokeCount": 7
+  },
+  "示": {
+    "reading": "しめす",
+    "meaning": "පෙන්වීම",
+    "strokeCount": 5
+  },
+  "父": {
+    "reading": "ちち",
+    "meaning": "පියා",
+    "strokeCount": 4
+  },
+  "母": {
+    "reading": "はは",
+    "meaning": "මව",
+    "strokeCount": 5
+  },
+  "文": {
+    "reading": "ぶん",
+    "meaning": "ලිපිය / වාක්‍යය",
+    "strokeCount": 4
+  },
+  "音": {
+    "reading": "おと",
+    "meaning": "හඬ",
+    "strokeCount": 9
+  },
+  "早": {
+    "reading": "はやい",
+    "meaning": "ඉක්මන් / කලින්",
+    "strokeCount": 6
+  },
+  "古": {
+    "reading": "ふるい",
+    "meaning": "පැරණි",
+    "strokeCount": 5
+  },
+  "王": {
+    "reading": "おう",
+    "meaning": "රජු",
+    "strokeCount": 4
+  },
+  "夕": {
+    "reading": "ゆう",
+    "meaning": "සවස",
+    "strokeCount": 3
+  },
+  "川": {
+    "reading": "かわ",
+    "meaning": "ගඟ",
+    "strokeCount": 3
+  },
+  "井": {
+    "reading": "い",
+    "meaning": "ළිඳ",
+    "strokeCount": 4
+  },
+  "矢": {
+    "reading": "や",
+    "meaning": "ඊතලය",
+    "strokeCount": 5
+  },
+  "豆": {
+    "reading": "まめ",
+    "meaning": "බෝංචි / ඇට",
+    "strokeCount": 7
+  },
+  "頁": {
+    "reading": "おおがい",
+    "meaning": "හිසට සම්බන්ධ කොටස",
+    "strokeCount": 9
+  },
+  "攵": {
+    "reading": "のぶん",
+    "meaning": "අතක ක්‍රියාවක් වැනි කොටස",
+    "strokeCount": 4
+  },
+  "聿": {
+    "reading": "ふでづくり",
+    "meaning": "ලිවීමේ පින්සල වැනි කොටස",
+    "strokeCount": 6
+  },
+  "囗": {
+    "reading": "くにがまえ",
+    "meaning": "වටකරන කොටුව",
+    "strokeCount": 3
+  },
+  "⻖": {
+    "reading": "こざとへん",
+    "meaning": "කඳු / උස් බිම කොටස"
+  },
+  "⻏": {
+    "reading": "おおざと",
+    "meaning": "ගම / ප්‍රදේශ කොටස"
+  },
+  "巾": {
+    "reading": "はば",
+    "meaning": "රෙදි කොටස",
+    "strokeCount": 3
+  },
+  "斤": {
+    "reading": "きん",
+    "meaning": "පොරව / මිනුම් අදහස",
+    "strokeCount": 4
+  },
+  "又": {
+    "reading": "また",
+    "meaning": "අතක් වැනි කොටස",
+    "strokeCount": 2
+  },
+  "欠": {
+    "reading": "かける",
+    "meaning": "අඩු වීම",
+    "strokeCount": 4
+  },
+  "方": {
+    "reading": "ほう・かた",
+    "meaning": "දිශාව / ආකාරය",
+    "strokeCount": 4
+  },
+  "生": {
+    "reading": "いきる・せい",
+    "meaning": "ජීවිතය / උපත",
+    "strokeCount": 5
+  },
+  "正": {
+    "reading": "ただしい",
+    "meaning": "නිවැරදි",
+    "strokeCount": 5
+  },
+  "百": {
+    "reading": "ひゃく",
+    "meaning": "සියය",
+    "strokeCount": 6
+  },
+  "里": {
+    "reading": "さと",
+    "meaning": "ගම / දුර ඒකකය",
+    "strokeCount": 7
+  },
+  "申": {
+    "reading": "もうす",
+    "meaning": "කීමේ ගෞරවනීය ආකාරය",
+    "strokeCount": 5
+  },
+  "合": {
+    "reading": "あう",
+    "meaning": "එක් වීම",
+    "strokeCount": 6
+  },
+  "同": {
+    "reading": "おなじ",
+    "meaning": "එකම",
+    "strokeCount": 6
+  },
+  "工": {
+    "reading": "こう",
+    "meaning": "වැඩ / නිර්මාණය",
+    "strokeCount": 3
+  },
+  "士": {
+    "reading": "し",
+    "meaning": "විද්වතා / වෘත්තිකයා",
+    "strokeCount": 3
+  },
+  "兄": {
+    "reading": "あに",
+    "meaning": "වැඩිමහල් සහෝදරයා",
+    "strokeCount": 5
+  },
+  "幺": {
+    "reading": "いとがしら",
+    "meaning": "කුඩා නූල් වැනි කොටස",
+    "strokeCount": 3
+  },
+  "卜": {
+    "reading": "ぼく",
+    "meaning": "පේන කීමේ සලකුණ",
+    "strokeCount": 2
+  },
+  "弓": {
+    "reading": "ゆみ",
+    "meaning": "දුන්න",
+    "strokeCount": 3
+  },
+  "走": {
+    "reading": "はしる",
+    "meaning": "දිවීම",
+    "strokeCount": 7
+  },
+  "食": {
+    "reading": "たべる",
+    "meaning": "කෑම",
+    "strokeCount": 9
+  },
+  "長": {
+    "reading": "ながい",
+    "meaning": "දිගු",
+    "strokeCount": 8
+  },
+  "多": {
+    "reading": "おおい",
+    "meaning": "බොහෝ",
+    "strokeCount": 6
+  },
+  "不": {
+    "reading": "ふ",
+    "meaning": "නැති / නොවන",
+    "strokeCount": 4
+  },
+  "用": {
+    "reading": "よう",
+    "meaning": "භාවිතය",
+    "strokeCount": 5
+  },
+  "也": {
+    "reading": "なり",
+    "meaning": "පැරණි ව්‍යාකරණ කොටස",
+    "strokeCount": 3
+  },
+  "主": {
+    "reading": "ぬし",
+    "meaning": "ප්‍රධානියා / හිමියා",
+    "strokeCount": 5
+  },
+  "直": {
+    "reading": "なおす・ちょく",
+    "meaning": "කෙළින් / නිවැරදි කිරීම",
+    "strokeCount": 8
+  },
+  "東": {
+    "reading": "ひがし",
+    "meaning": "නැගෙනහිර",
+    "strokeCount": 8
+  },
+  "西": {
+    "reading": "にし",
+    "meaning": "බටහිර",
+    "strokeCount": 6
+  },
+  "南": {
+    "reading": "みなみ",
+    "meaning": "දකුණ",
+    "strokeCount": 9
+  },
+  "北": {
+    "reading": "きた",
+    "meaning": "උතුර",
+    "strokeCount": 5
+  }
+}
