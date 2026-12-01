@@ -80,9 +80,15 @@ export default function App() {
     setQuery("");
     setActionError("");
   }
-  function openStudyCard(kanji) {
-    changeView("kanji");
-    setStudyGlyph(kanji);
+  function saveStudyVocabulary(word) {
+    return save("entries", {
+      ...word,
+      id: uid(),
+      type: "word",
+      custom: true,
+      created: Date.now(),
+      explain: "Kanji studio වචන එකතුවෙන් එකතු කළ වචනයකි.",
+    });
   }
   function openPdfWords(number) {
     changeView("word");
@@ -176,7 +182,13 @@ export default function App() {
             </button>
           </div>
         )}
-        {view === "formation" ? <WordFormation /> : view==="kanji" ? <Suspense fallback={<p role="status">Loading kanji studio…</p>}><KanjiStudio key={studyGlyph} initialGlyph={studyGlyph} onOpenPdfWords={openPdfWords} records={records} entries={entries} onSave={r=>save("meta",r)} onAddVocabulary={word=>save("entries",{...word,id:uid(),type:"word",custom:true,created:Date.now(),explain:"Kanji studio වචන එකතුවෙන් එකතු කළ වචනයකි."})}/></Suspense> : view==="study" ? <StudyCenter entries={entries} records={records} onSave={r=>save("meta",r)}/> : <section className="collection-panel">
+        {view === "formation" ? <WordFormation /> : view==="kanji" ? <Suspense fallback={<p role="status">Loading kanji studio…</p>}><KanjiStudio
+          onOpenPdfWords={openPdfWords}
+          records={records}
+          entries={entries}
+          onSave={r => save("meta", r)}
+          onAddVocabulary={saveStudyVocabulary}
+        /></Suspense> : view==="study" ? <StudyCenter entries={entries} records={records} onSave={r=>save("meta",r)}/> : <section className="collection-panel">
           <div className="collection-heading">
             <div>
               <span className="eyebrow">YOUR KNOWLEDGE, ORGANIZED</span>
@@ -306,7 +318,7 @@ export default function App() {
                     key={entry.id}
                     entry={entry}
                     bookNumber={filterBookNumber(filter)}
-                    onStudyKanji={openStudyCard}
+                    onStudyKanji={setStudyGlyph}
                     onSave={(e) => attempt(() => save("entries", e))}
                     onEdit={(e) => setEditor({ entry: e })}
                     onDelete={(e) =>
@@ -404,6 +416,19 @@ export default function App() {
           එකකට යන්න කලින් backup එකක් ගන්න.
         </p>
       </main>
+      {studyGlyph && (
+        <Suspense fallback={null}>
+          <KanjiStudio
+            key={studyGlyph}
+            previewGlyph={studyGlyph}
+            onClosePreview={() => setStudyGlyph("")}
+            records={records}
+            entries={entries}
+            onSave={r => save("meta", r)}
+            onAddVocabulary={saveStudyVocabulary}
+          />
+        </Suspense>
+      )}
       {editor && (
         <EntryEditor
           entry={editor.entry}

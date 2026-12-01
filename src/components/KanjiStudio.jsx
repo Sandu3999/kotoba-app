@@ -41,16 +41,22 @@ function MemoryPicture({ card, custom, mode = "shape", guide = false }) {
   const step = grid > 1 ? 100 / (grid - 1) : 0;
   return <div className="kanji-shape-picture"><div className="kanji-memory-picture" role="img" aria-label={`${card.kanji}: ${card.meaning} — ${mode === "shape" ? "අකුරේ හැඩයට බැඳුණු AI මතක රූපය" : "AI memory illustration"}`} style={{ backgroundImage: `url(${atlases[art.atlas || "original"]})`, backgroundSize: `${grid * 100}% ${grid * 100}%`, backgroundPosition: `${art.tile % grid * step}% ${Math.floor(art.tile / grid) * step}%` }} />{guide && <div className="kanji-shape-overlay"><KanjiDiagram card={card} colored={false}/></div>}</div>;
 }
-export default function KanjiStudio({ records, onSave, entries = [], onAddVocabulary, onOpenPdfWords, initialGlyph = "" }) {
+export default function KanjiStudio({ records, onSave, entries = [], onAddVocabulary, onOpenPdfWords, previewGlyph = "", onClosePreview }) {
   const [query, setQuery] = useState(""), [filter, setFilter] = useState("all"), [limit, setLimit] = useState(24), [session, setSession] = useState(() => {
-    const card = initialGlyph && cards.find(c => c.kanji === initialGlyph);
+    const card = previewGlyph && cards.find(c => c.kanji === previewGlyph);
     return card ? [card] : null;
   }), [index, setIndex] = useState(0), [error, setError] = useState(""), [notice, setNotice] = useState(""), [busy, setBusy] = useState(false);
   const [sessionMode, setSessionMode] = useState("browse");
   const locked = useRef(false);
   const bookNumber = filterBookNumber(filter);
-  const visible = useMemo(() => findKanji(cards, query, filter, records).sort((a, b) => bookNumber ? a.bookPositions[bookNumber] - b.bookPositions[bookNumber] : filter === "book" ? a.bookOrder - b.bookOrder : a.pictureOrder - b.pictureOrder), [query, filter, records, bookNumber]);
-  const due = dueEntries(cards, records), reviewed = records.filter((r) => r.kind === "review" && r.entryId?.startsWith("kanji:")).length;
+  const visible = useMemo(() => {
+    if (previewGlyph) return [];
+    return findKanji(cards, query, filter, records).sort((a, b) => bookNumber ? a.bookPositions[bookNumber] - b.bookPositions[bookNumber] : filter === "book" ? a.bookOrder - b.bookOrder : a.pictureOrder - b.pictureOrder);
+  }, [query, filter, records, bookNumber, previewGlyph]);
+  function closeSession() {
+    if (onClosePreview) onClosePreview();
+    else setSession(null);
+  }
   function selectCollection(collection) {
     setFilter(collection);
     setQuery("");
@@ -85,7 +91,7 @@ export default function KanjiStudio({ records, onSave, entries = [], onAddVocabu
       await onSave(scheduleReview(c.id, previous, grade));
       if (index + 1 === session.length) {
         setNotice(sessionMode === "review" ? `${session.length} kanji reviewed. Review දිනය සුරැකිණි.` : "Review දිනය සුරැකිණි.");
-        setSession(null);
+        closeSession();
       } else setIndex(index + 1);
     } catch (e) {
       setError(e.message);
@@ -94,6 +100,35 @@ export default function KanjiStudio({ records, onSave, entries = [], onAddVocabu
       setBusy(false);
     }
   }
+  const card = session?.[index];
+  const lesson = card && (
+    <KanjiLesson
+      key={card.id}
+      card={card}
+      record={records.find(r => r.id === noteId(card.kanji))}
+      entries={entries}
+      onAddVocabulary={onAddVocabulary}
+      onSave={onSave}
+      onClose={() => { if (!locked.current) closeSession(); }}
+      onRate={rate}
+      busy={busy}
+      error={error}
+      position={index + 1}
+      total={session.length}
+      recall={sessionMode === "review"}
+      onPrevious={sessionMode === "browse" && index > 0 ? () => !locked.current && setIndex(index - 1) : null}
+      onNext={sessionMode === "browse" && index + 1 < session.length ? () => !locked.current && setIndex(index + 1) : null}
+    />
+  );
+  if (previewGlyph) {
+    return lesson || (
+      <Modal title={`Kanji ${previewGlyph}`} onClose={onClosePreview}>
+        <p lang="si">මේ කන්ජි අකුරට study card එකක් තවම නැහැ.</p>
+      </Modal>
+    );
+  }
+
+  const due = dueEntries(cards, records), reviewed = records.filter((r) => r.kind === "review" && r.entryId?.startsWith("kanji:")).length;
   return <section className="kanji-studio"><div className="kanji-intro"><div><span className="eyebrow">SEE IT. BUILD IT. WRITE IT.</span><h2>A picture worth remembering.</h2><p>කන්ජි {cards.length}ටම රූපය, කියවීම, සිංහල මතක කතාව, උදාහරණය සහ අදාළ වචන එකම card එකක. රූපය බලන්න, පාට කොටස් සසඳන්න, ඉන්පසු මතකයෙන් ලියන්න.</p></div><div className="kanji-intro-glyph" aria-hidden="true">想</div></div><StudyBooks onStudy={n => selectCollection("word" + n)} onWords={onOpenPdfWords} current={bookNumber}/><div className="book-page-banner"><div><span className="kanji-section-label">YOUR UPLOADED PAGE</span><h3>Kanji Master · visible pages 14–15</h3><p>ඔබ එවූ photo එකෙන් kanji 30ක් සහ වචන / උදාහරණ 107ක්. මුල් N2 set එකේ නැති මූලික kanji 28කුත් එකතු කළා. මෙය සම්පූර්ණ පොත නොවේ.</p></div><button type="button" onClick={() => selectCollection("book")}>Study this book page</button></div><div className="kanji-stats"><span><b>{cards.length}</b> Study kanji</span><span><b>{cards.filter((c) => c.tile !== void 0).length}</b> AI memory pictures</span><span><b>{reviewed}</b> Reviewed</span><span><b>{due.length}</b> Due / new</span></div><p className="kanji-vocabulary-total"><b>{bundledWords.length.toLocaleString()}</b> bundled study words · මුල් N2 study kanji 367ට අවම වචන 3ක් · hiragana + සිංහල</p><div className="kanji-tools"><label className="kanji-search-label">Find a kanji<input aria-label="Search kanji" placeholder="漢字, ひらがな, සිංහල…" value={query} onChange={(e) => {
     setQuery(e.target.value);
     setLimit(24);
@@ -103,7 +138,7 @@ export default function KanjiStudio({ records, onSave, entries = [], onAddVocabu
   }}><option value="all">All study kanji</option>{studyBooks.map(b => <option key={b.number} value={"word" + b.number}>Word List {b.number} · {b.positions.size} kanji</option>)}<option value="book">Uploaded book page · 30 kanji</option><option value="n2">N2 study list · 367</option><option value="extras">Reference extras · 5</option><option value="illustrated">AI illustrated</option><option value="due">Due & new</option><option value="reviewed">Reviewed</option></select></label><button className="primary" onClick={review}>Review up to 10 kanji</button></div><p className="notice">මෙය නිල JLPT සම්පූර්ණ syllabus එකක් නොව N2 study list එකක්. N3–N5 kanji ද N2 සඳහා අවශ්‍යයි. රූප කතා මතක උපක්‍රම පමණයි; kanji එකේ ඓතිහාසික උපත නොවේ.</p>{notice && <p className="kanji-success" role="status">{notice}</p>}<div className="kanji-result-count" role="status">{visible.length} kanji · {visible.filter((c) => c.story).length} memory stories</div><div className="kanji-gallery">{visible.slice(0, limit).map((c) => <button type="button" className="kanji-tile" key={c.id} aria-label={"Study " + c.kanji} onClick={() => open(c)}><div className="kanji-tile-art">{c.tile !== void 0 ? <MemoryPicture card={c} /> : <KanjiDiagram card={c} />}<span className="kanji-tile-badge">{c.strokes.length} strokes</span></div><div className="kanji-tile-caption"><span lang="ja">{c.kanji}</span><div><b>{c.meaning}</b><small>{[...c.on, ...c.kun].slice(0, 3).join(" · ")}</small><small className="kanji-word-badge">{c.wordCount} study words</small></div></div></button>)}</div>{!visible.length && <div className="empty"><h3>Kanji හමු නොවීය</h3><p>වෙනත් කියවීමක් හෝ සිංහල අර්ථයක් සොයන්න.</p><button onClick={() => {
     setQuery("");
     setFilter("all");
-  }}>Show all kanji</button></div>}{visible.length > limit && <button className="kanji-load-more" onClick={() => setLimit(limit + 24)}>Show more kanji ({visible.length - limit} remaining)</button>}<p className="kanji-attribution">Stroke paths & components: <a href="https://kanjivg.tagaini.net/" target="_blank" rel="noreferrer">KanjiVG</a> © Ulrich Apel & contributors · CC BY-SA 3.0. Readings: KANJIDIC / EDRDG via David Gouveia’s kanji-data. <a href={new URL("kanji/NOTICE.md", new URL(import.meta.env.BASE_URL, document.baseURI)).href} target="_blank" rel="noreferrer">Data credits</a></p>{session && <KanjiLesson entries={entries} onAddVocabulary={onAddVocabulary} key={session[index].id} card={session[index]} record={records.find((r) => r.id === noteId(session[index].kanji))} onSave={onSave} onClose={() => { if (!locked.current) setSession(null); }} onRate={rate} busy={busy} error={error} position={index + 1} total={session.length} recall={sessionMode === "review"} onPrevious={sessionMode === "browse" && index > 0 ? () => !locked.current && setIndex(index - 1) : null} onNext={sessionMode === "browse" && index + 1 < session.length ? () => !locked.current && setIndex(index + 1) : null} />}</section>;
+  }}>Show all kanji</button></div>}{visible.length > limit && <button className="kanji-load-more" onClick={() => setLimit(limit + 24)}>Show more kanji ({visible.length - limit} remaining)</button>}<p className="kanji-attribution">Stroke paths & components: <a href="https://kanjivg.tagaini.net/" target="_blank" rel="noreferrer">KanjiVG</a> © Ulrich Apel & contributors · CC BY-SA 3.0. Readings: KANJIDIC / EDRDG via David Gouveia’s kanji-data. <a href={new URL("kanji/NOTICE.md", new URL(import.meta.env.BASE_URL, document.baseURI)).href} target="_blank" rel="noreferrer">Data credits</a></p>{lesson}</section>;
 }
 function KanjiLesson({ card, record, entries, onAddVocabulary, onSave, onClose, onRate, busy, error, position, total, recall, onPrevious, onNext }) {
   const [revealed, setRevealed] = useState(!recall), [note, setNote] = useState(record?.note || ''), [picture, setPicture] = useState(record?.picture || ''), [status, setStatus] = useState(''), [saving, setSaving] = useState(false), [imageBusy, setImageBusy] = useState(false);

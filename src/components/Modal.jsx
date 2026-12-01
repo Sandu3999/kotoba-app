@@ -1,8 +1,8 @@
-import { useEffect, useRef, useId } from "react";
+import { useLayoutEffect, useRef, useId } from "react";
 export function Modal({ title, onClose, children, wide = false, busy = false }) {
   const ref = useRef();
   const titleId = useId();
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = ref.current;
     el.showModal();
     return () => el.close();
